@@ -1,0 +1,48 @@
+# Milestone 6C — Manual Acceptance Checklist
+
+Prepared: **2026-11-26**  
+Acceptance status: **BLOCKED** — browser and physical-device checks below have not been executed in a controlled acceptance session. Do not treat automated tests as manual acceptance.
+
+## Test record
+
+For every manual run, record tester, date/time and timezone, browser/version, OS/device, frontend origin, backend URL, session/job ID where applicable, result (`PASS`, `FAIL`, `BLOCKED`, `NOT TESTED`), evidence path, and defect ID. Use an actual supported MP4 and actual backend results. Do not seed incidents or fabricate detections for acceptance.
+
+| ID | Status | Test | Expected result and execution notes | Evidence location | Test date |
+|---|---|---|---|---|---|
+| AUTO-01 | PASS | Backend automated suite | Carry-forward result: 84 passed, 1 skipped. The run includes CORS configuration and API tests; it is not browser acceptance. | Prior Milestone 6B test output in this conversation; test sources: `backend/tests/` | 2026-11-26 (reported) |
+| AUTO-02 | PASS | Frontend automated suite | Carry-forward result: 48 passed. UI tests use mocks where noted below. | Prior Milestone 6B test output in this conversation; sources: `frontend/src/components/*test.jsx`, `frontend/src/services/*test.js` | 2026-11-26 (reported) |
+| AUTO-03 | PASS | Frontend production build | Carry-forward result: `npm run build` passed. | Prior Milestone 6B command output; generated output under `frontend/dist/` | 2026-11-26 (reported) |
+| DEMO-00 | PASS | Demo page initial empty state | Opened the actual Demo Mode page and observed “No video selected” with SIMULATION visible. This is only an initial-page check; upload, processing and playback were not executed. | Prior Milestone 6B CUA screenshot displayed in this conversation; no saved screenshot artifact | 2026-11-26 |
+| DEMO-01 | BLOCKED | Upload a real MP4 | Use an MP4 accepted by the file picker and backend. Confirm selected name/size, then select **Upload and process**. Do not use a fake/mock response for this acceptance row. | No saved successful-upload screenshot or session evidence | — |
+| DEMO-02 | BLOCKED | Upload progress and IDs | Observe the upload progress indicator. Record the backend video ID and processing session/job ID. Verify the IDs match the backend response/session view. | No browser network capture or response artifact | — |
+| DEMO-03 | BLOCKED | Processing lifecycle | Observe backend-reported queued/processing state and terminal completed/failed state. If it fails, capture the backend error. Confirm status polling/network behavior. | No browser or backend session log | — |
+| DEMO-04 | BLOCKED | Playback controls | With the uploaded video loaded, test play, pause, replay to zero, and seeking to at least two positions. Check displayed playhead/duration. | No browser recording | — |
+| DEMO-05 | BLOCKED | Timestamp overlays | At a returned detection timestamp, compare displayed category, confidence, frame/time, and box to the session API's actual detection metadata and source-video pixel coordinates. Check a nearby time with no matching detection; the overlay should clear. Never infer a box from appearance alone. | No paired API response and browser screenshot | — |
+| DEMO-06 | BLOCKED | SIMULATION persistence | Confirm SIMULATION remains visible before upload, during processing, after completion, after an upload error, and after selecting another video. | Only the initial empty-state screenshot was displayed during prior inspection; no saved image artifact | — |
+| DEMO-07 | BLOCKED | Empty, invalid, unsupported and failure states | Confirm no selected file shows the empty prompt; invalid extension/unsupported content is rejected clearly; upload/network failure is visible; backend processing failure displays its returned error. No fabricated detections should appear. | No saved error-state screenshots | — |
+| LIVE-01 | BLOCKED | Permission granted and session startup | On a physical webcam, start monitoring and grant video permission only. Confirm the camera status, backend session ID, dedicated live-camera WebSocket status, and actual preview. | No physical-device evidence | — |
+| LIVE-02 | BLOCKED | Permission denied | Deny video permission. Confirm the page reports denial, creates no false detections, releases any acquired resources, and allows a later retry. | No physical-device evidence; mocked coverage is `frontend/src/components/LiveMonitoring.test.jsx` | — |
+| LIVE-03 | BLOCKED | Camera unavailable | Disconnect/disable the camera or choose an unavailable device. Confirm a useful unavailable/error state and no active backend session left behind. | No physical-device evidence; mocked coverage is `frontend/src/components/LiveMonitoring.test.jsx` | — |
+| LIVE-04 | BLOCKED | Actual person detection | With a person visible to the real camera, verify at least one person result returned by the backend and compare category, confidence, processing time, source dimensions and bounding box to the camera overlay. Record only observations actually returned. | No physical inference response or screenshot | — |
+| LIVE-05 | BLOCKED | Stop and cleanup | Stop monitoring. Verify camera track indicator stops, preview is off, live session becomes stopped, and both camera and ingest socket are closed. Check backend session/detection endpoint if available. | No physical-device or backend cleanup evidence | — |
+| LIVE-06 | BLOCKED | Interruption and reconnect | Interrupt the camera or network, observe connection state, then restore it. Verify reconnect creates/uses a valid session per implementation, resumes only real inference, and the old session is stopped/terminal. | No browser/network or backend session evidence; reconnect logic has mocked coverage in `frontend/src/components/LiveMonitoring.test.jsx` | — |
+| INC-01 | BLOCKED | Genuine incident history | Open the incident list against the real backend. Confirm rows match API records, including mode and review status. Do not create a record manually to force this test. | No browser capture or API list response | — |
+| INC-02 | BLOCKED | Incident details and linked evidence | Open a genuine incident. Compare incident fields and linked detection IDs/metadata with backend responses. Verify only available evidence media is shown; absence of media is reported clearly. | No browser capture, API response, or evidence file | — |
+| INC-03 | BLOCKED | Supported review actions | Test acknowledge (`reviewed`) and false-positive (`dismissed`) only when enabled by the backend API. Resolve is not supported by the current contract/UI and must not be tested as an available action. | No action request/response evidence | — |
+| INC-04 | BLOCKED | Persistence after refresh | After a supported review action succeeds, reload the browser and confirm the same status from the backend. Record incident ID and response. | No before/after API or browser evidence | — |
+| SET-01 | BLOCKED | Settings page | Open Settings. Verify READ ONLY and unavailable configuration state, supported per-session request fields, and no silent threshold/model changes. | No browser screenshot | — |
+| A11Y-01 | BLOCKED | Desktop and mobile layout | Inspect Dashboard, Demo, Live Monitoring, Incidents, Models/Health and Settings at laptop width and a narrow mobile viewport. Check no clipped controls, unusable tables, or horizontal overflow. | No viewport screenshots | — |
+| A11Y-02 | BLOCKED | Keyboard and focus | Navigate sidebar, dialogs/controls, file picker, filters, playback, review actions and mobile navigation using keyboard only. Verify focus is visible and order is sensible. | No keyboard walkthrough evidence | — |
+| NET-01 | BLOCKED | Browser console and requests | Inspect console and Network panel through upload, live start/stop, incident review and refresh. Record failed API/WS requests, CORS errors, unhandled exceptions, reconnect attempts and HTTP status. | No console/network export | — |
+| CORS-01 | PASS | Origin/preflight API checks | Focused backend tests verified preflight and normal health requests for `localhost` and `127.0.0.1` on configured dev ports and rejection of an unlisted port. This is API-level, not a browser-origin run. | `backend/tests/test_api.py::test_cors_preflight_and_api_requests_for_both_dev_hostnames`; `backend/tests/test_config.py`; prior command output in conversation | 2026-11-26 |
+
+## Existing automated coverage (not manual acceptance)
+
+- `frontend/src/components/DemoMode.test.jsx` mocks API upload/status and covers empty, invalid file, upload progress/session ID, backend failure and upload error states. It does not exercise a real MP4 decode or compare real backend timestamps/boxes in a browser.
+- `frontend/src/components/LiveMonitoring.test.jsx` mocks `getUserMedia`, backend sessions and WebSocket responses. It covers permission denial/unavailable states, mocked detections, stop cleanup and reconnect logic. It is **not** physical-camera acceptance.
+- `frontend/src/components/Incidents.test.jsx` uses API mocks for filtering/pagination, refresh, empty/error, detail metadata and supported review requests. It does not prove real persistence after refresh.
+- `frontend/src/components/SystemPages.test.jsx` covers Settings read-only behavior and system/analytics mocked states. It does not prove responsive layout or keyboard acceptance.
+
+## Safe execution boundary
+
+Use a dedicated project browser profile/window or ask the user to open the project in a separate acceptance session. Do not navigate or alter an existing personal browser session. Camera permission must be granted by the device owner in the acceptance browser. Record `BLOCKED` if no safe browser/device session is available.

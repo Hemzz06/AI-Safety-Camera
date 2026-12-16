@@ -1,0 +1,4 @@
+"video_path","fire_present","smoke_present"
+"D:\AI Safety camera\backend\data\fire_smoke_eval\fire\3742-174173818_medium.mp4","true","false"
+"D:\AI Safety camera\backend\data\fire_smoke_eval\negative\16436842-hd_1920_1080_24fps.mp4","false","false"
+"D:\AI Safety camera\backend\data\fire_smoke_eval\smoke\3068-165796695_medium.mp4","false","true"

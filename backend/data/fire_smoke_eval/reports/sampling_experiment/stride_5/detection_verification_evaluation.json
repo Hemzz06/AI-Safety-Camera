@@ -1,0 +1,4563 @@
+{
+  "schema_version": 1,
+  "dataset_split": "Frozen baseline: the original three-clip manifest.csv. The supplemental expanded_manifest.csv, FIRESENSE clips, and clips marked ambiguous are not included in this split.",
+  "manifest_clip_count": 3,
+  "evaluated_complete_clip_count": 3,
+  "excluded_or_incomplete_clips": [],
+  "model_path": "D:\\AI Safety camera\\models\\fire_smoke.pt",
+  "class_name_to_id": {
+    "smoke": 0,
+    "fire": 1
+  },
+  "confidence_threshold": 0.25,
+  "sample_every_frames": 5,
+  "total_sampled_frames": 377,
+  "total_processing_seconds": 32.790479,
+  "total_inference_seconds": 22.327199,
+  "sampling_convention": "Frame 1, then every N frames (one-based frame numbers)",
+  "event_verification": {
+    "min_distinct_frames": 8,
+    "window_frames": 30,
+    "thresholds_validated": false,
+    "max_sampled_frames_per_window": 6,
+    "threshold_reachable_given_sampling": false
+  },
+  "raw_detection_metrics": {
+    "fire": {
+      "positive_clips_in_manifest": 1,
+      "negative_clips_in_manifest": 2,
+      "complete_clips_scored": 3,
+      "positive_clips_scored": 1,
+      "negative_clips_scored": 2,
+      "tp": 1,
+      "fp": 0,
+      "tn": 2,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "specificity": 1.0,
+      "f1": 1.0
+    },
+    "smoke": {
+      "positive_clips_in_manifest": 1,
+      "negative_clips_in_manifest": 2,
+      "complete_clips_scored": 3,
+      "positive_clips_scored": 1,
+      "negative_clips_scored": 2,
+      "tp": 1,
+      "fp": 2,
+      "tn": 0,
+      "fn": 0,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "specificity": 0.0,
+      "f1": 0.5
+    }
+  },
+  "verified_incident_metrics": {
+    "fire": {
+      "positive_clips_in_manifest": 1,
+      "negative_clips_in_manifest": 2,
+      "complete_clips_scored": 3,
+      "positive_clips_scored": 1,
+      "negative_clips_scored": 2,
+      "tp": 0,
+      "fp": 0,
+      "tn": 2,
+      "fn": 1,
+      "precision": null,
+      "recall": 0.0,
+      "specificity": 1.0,
+      "f1": 0.0
+    },
+    "smoke": {
+      "positive_clips_in_manifest": 1,
+      "negative_clips_in_manifest": 2,
+      "complete_clips_scored": 3,
+      "positive_clips_scored": 1,
+      "negative_clips_scored": 2,
+      "tp": 0,
+      "fp": 0,
+      "tn": 2,
+      "fn": 1,
+      "precision": null,
+      "recall": 0.0,
+      "specificity": 1.0,
+      "f1": 0.0
+    }
+  },
+  "raw_detection_counts": {
+    "fire": 304,
+    "smoke": 27
+  },
+  "verified_incident_counts": {
+    "fire": 0,
+    "smoke": 0
+  },
+  "false_incidents_on_negative_clips": {
+    "fire": [],
+    "smoke": []
+  },
+  "false_incident_counts_on_negative_clips": {
+    "fire": 0,
+    "smoke": 0
+  },
+  "positive_clips_missed_by_event_verification": {
+    "fire": [
+      "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\fire\\3742-174173818_medium.mp4"
+    ],
+    "smoke": [
+      "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\smoke\\3068-165796695_medium.mp4"
+    ]
+  },
+  "positive_clip_miss_counts_after_event_verification": {
+    "fire": 1,
+    "smoke": 1
+  },
+  "per_clip": [
+    {
+      "video_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\fire\\3742-174173818_medium.mp4",
+      "status": "complete",
+      "error": null,
+      "decoded_frames": 1446,
+      "declared_frames": 1446,
+      "sampled_frames": 290,
+      "inference_seconds": 18.05939,
+      "processing_seconds": 26.12064,
+      "manifest_label": {
+        "fire": true,
+        "smoke": false
+      },
+      "raw_detection_count": 318,
+      "raw_detection_counts": {
+        "fire": 304,
+        "smoke": 14
+      },
+      "raw_predictions": {
+        "fire": true,
+        "smoke": true
+      },
+      "verified_incident_count": 0,
+      "verified_incident_counts": {
+        "fire": 0,
+        "smoke": 0
+      },
+      "verified_predictions": {
+        "fire": false,
+        "smoke": false
+      },
+      "confidence_ranges": {
+        "fire": {
+          "min": 0.250179,
+          "max": 0.856539
+        },
+        "smoke": {
+          "min": 0.258773,
+          "max": 0.587738
+        }
+      },
+      "raw_detections": [
+        {
+          "detection_id": 1,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 51,
+          "category": "fire",
+          "confidence": 0.470054,
+          "bbox": [
+            597.08,
+            426.48,
+            632.73,
+            470.56
+          ]
+        },
+        {
+          "detection_id": 2,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 71,
+          "category": "fire",
+          "confidence": 0.33547,
+          "bbox": [
+            540.85,
+            164.43,
+            718.13,
+            547.32
+          ]
+        },
+        {
+          "detection_id": 3,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 76,
+          "category": "fire",
+          "confidence": 0.290256,
+          "bbox": [
+            518.63,
+            67.33,
+            733.53,
+            546.69
+          ]
+        },
+        {
+          "detection_id": 4,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 81,
+          "category": "fire",
+          "confidence": 0.668306,
+          "bbox": [
+            548.18,
+            24.86,
+            677.15,
+            531.06
+          ]
+        },
+        {
+          "detection_id": 5,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 86,
+          "category": "fire",
+          "confidence": 0.774384,
+          "bbox": [
+            569.44,
+            10.44,
+            716.06,
+            528.46
+          ]
+        },
+        {
+          "detection_id": 6,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 91,
+          "category": "fire",
+          "confidence": 0.753699,
+          "bbox": [
+            564.54,
+            132.44,
+            709.6,
+            536.14
+          ]
+        },
+        {
+          "detection_id": 7,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 91,
+          "category": "fire",
+          "confidence": 0.279682,
+          "bbox": [
+            525.37,
+            511.37,
+            550.44,
+            533.97
+          ]
+        },
+        {
+          "detection_id": 8,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 96,
+          "category": "fire",
+          "confidence": 0.745812,
+          "bbox": [
+            570.25,
+            66.64,
+            705.48,
+            523.84
+          ]
+        },
+        {
+          "detection_id": 9,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 101,
+          "category": "fire",
+          "confidence": 0.804061,
+          "bbox": [
+            547.7,
+            42.49,
+            723.99,
+            534.53
+          ]
+        },
+        {
+          "detection_id": 10,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 106,
+          "category": "fire",
+          "confidence": 0.754999,
+          "bbox": [
+            562.56,
+            17.29,
+            720.19,
+            527.47
+          ]
+        },
+        {
+          "detection_id": 11,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 111,
+          "category": "fire",
+          "confidence": 0.841799,
+          "bbox": [
+            540.14,
+            38.28,
+            721.27,
+            528.89
+          ]
+        },
+        {
+          "detection_id": 12,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 116,
+          "category": "fire",
+          "confidence": 0.808434,
+          "bbox": [
+            558.65,
+            154.91,
+            729.25,
+            531.14
+          ]
+        },
+        {
+          "detection_id": 14,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 121,
+          "category": "fire",
+          "confidence": 0.794755,
+          "bbox": [
+            538.32,
+            56.25,
+            740.91,
+            569.41
+          ]
+        },
+        {
+          "detection_id": 15,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 126,
+          "category": "fire",
+          "confidence": 0.754161,
+          "bbox": [
+            523.96,
+            92.12,
+            732.73,
+            579.5
+          ]
+        },
+        {
+          "detection_id": 17,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 131,
+          "category": "fire",
+          "confidence": 0.613511,
+          "bbox": [
+            518.17,
+            18.36,
+            734.79,
+            542.88
+          ]
+        },
+        {
+          "detection_id": 18,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 136,
+          "category": "fire",
+          "confidence": 0.8017,
+          "bbox": [
+            530.14,
+            12.39,
+            733.24,
+            529.77
+          ]
+        },
+        {
+          "detection_id": 19,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 141,
+          "category": "fire",
+          "confidence": 0.79002,
+          "bbox": [
+            525.87,
+            54.18,
+            733.82,
+            531.71
+          ]
+        },
+        {
+          "detection_id": 20,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 146,
+          "category": "fire",
+          "confidence": 0.700901,
+          "bbox": [
+            529.12,
+            74.15,
+            730.54,
+            527.94
+          ]
+        },
+        {
+          "detection_id": 22,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 151,
+          "category": "fire",
+          "confidence": 0.774854,
+          "bbox": [
+            540.54,
+            13.07,
+            731.84,
+            528.4
+          ]
+        },
+        {
+          "detection_id": 23,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 156,
+          "category": "fire",
+          "confidence": 0.765836,
+          "bbox": [
+            566.01,
+            21.22,
+            735.36,
+            530.93
+          ]
+        },
+        {
+          "detection_id": 24,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 161,
+          "category": "fire",
+          "confidence": 0.804561,
+          "bbox": [
+            556.96,
+            44.1,
+            738.0,
+            527.58
+          ]
+        },
+        {
+          "detection_id": 25,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 166,
+          "category": "fire",
+          "confidence": 0.803341,
+          "bbox": [
+            555.61,
+            71.57,
+            735.0,
+            529.91
+          ]
+        },
+        {
+          "detection_id": 26,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 171,
+          "category": "fire",
+          "confidence": 0.846258,
+          "bbox": [
+            546.2,
+            72.83,
+            736.39,
+            529.3
+          ]
+        },
+        {
+          "detection_id": 27,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 176,
+          "category": "fire",
+          "confidence": 0.806756,
+          "bbox": [
+            547.62,
+            11.84,
+            737.1,
+            527.58
+          ]
+        },
+        {
+          "detection_id": 28,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 181,
+          "category": "fire",
+          "confidence": 0.803168,
+          "bbox": [
+            534.44,
+            75.32,
+            739.78,
+            543.08
+          ]
+        },
+        {
+          "detection_id": 29,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 181,
+          "category": "fire",
+          "confidence": 0.314669,
+          "bbox": [
+            640.18,
+            64.59,
+            758.36,
+            572.55
+          ]
+        },
+        {
+          "detection_id": 30,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 186,
+          "category": "fire",
+          "confidence": 0.810106,
+          "bbox": [
+            524.39,
+            59.79,
+            733.88,
+            542.38
+          ]
+        },
+        {
+          "detection_id": 31,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 186,
+          "category": "fire",
+          "confidence": 0.308122,
+          "bbox": [
+            700.05,
+            664.91,
+            736.11,
+            689.36
+          ]
+        },
+        {
+          "detection_id": 32,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 186,
+          "category": "fire",
+          "confidence": 0.302457,
+          "bbox": [
+            601.41,
+            160.69,
+            731.72,
+            537.49
+          ]
+        },
+        {
+          "detection_id": 33,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 191,
+          "category": "fire",
+          "confidence": 0.84314,
+          "bbox": [
+            530.86,
+            132.95,
+            738.38,
+            543.15
+          ]
+        },
+        {
+          "detection_id": 34,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 191,
+          "category": "fire",
+          "confidence": 0.44229,
+          "bbox": [
+            697.12,
+            665.12,
+            751.48,
+            689.7
+          ]
+        },
+        {
+          "detection_id": 35,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 196,
+          "category": "fire",
+          "confidence": 0.759589,
+          "bbox": [
+            557.44,
+            86.6,
+            731.38,
+            523.38
+          ]
+        },
+        {
+          "detection_id": 36,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 201,
+          "category": "fire",
+          "confidence": 0.642197,
+          "bbox": [
+            560.25,
+            174.22,
+            732.96,
+            531.55
+          ]
+        },
+        {
+          "detection_id": 37,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 206,
+          "category": "fire",
+          "confidence": 0.763331,
+          "bbox": [
+            564.58,
+            102.84,
+            727.35,
+            521.83
+          ]
+        },
+        {
+          "detection_id": 38,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 211,
+          "category": "fire",
+          "confidence": 0.778755,
+          "bbox": [
+            571.35,
+            119.2,
+            734.21,
+            522.36
+          ]
+        },
+        {
+          "detection_id": 39,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 216,
+          "category": "fire",
+          "confidence": 0.727713,
+          "bbox": [
+            596.87,
+            167.31,
+            731.53,
+            517.27
+          ]
+        },
+        {
+          "detection_id": 40,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 221,
+          "category": "fire",
+          "confidence": 0.782869,
+          "bbox": [
+            564.85,
+            174.8,
+            734.97,
+            522.34
+          ]
+        },
+        {
+          "detection_id": 41,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 226,
+          "category": "fire",
+          "confidence": 0.783713,
+          "bbox": [
+            568.11,
+            156.47,
+            736.99,
+            541.88
+          ]
+        },
+        {
+          "detection_id": 42,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 231,
+          "category": "fire",
+          "confidence": 0.811421,
+          "bbox": [
+            567.64,
+            169.9,
+            745.2,
+            534.65
+          ]
+        },
+        {
+          "detection_id": 43,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 236,
+          "category": "fire",
+          "confidence": 0.751454,
+          "bbox": [
+            564.79,
+            146.75,
+            730.66,
+            535.41
+          ]
+        },
+        {
+          "detection_id": 44,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 236,
+          "category": "fire",
+          "confidence": 0.639064,
+          "bbox": [
+            665.36,
+            471.36,
+            735.99,
+            595.74
+          ]
+        },
+        {
+          "detection_id": 45,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 241,
+          "category": "fire",
+          "confidence": 0.779305,
+          "bbox": [
+            554.9,
+            33.15,
+            732.89,
+            583.5
+          ]
+        },
+        {
+          "detection_id": 46,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 241,
+          "category": "fire",
+          "confidence": 0.572677,
+          "bbox": [
+            665.7,
+            474.67,
+            740.48,
+            594.12
+          ]
+        },
+        {
+          "detection_id": 47,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 246,
+          "category": "fire",
+          "confidence": 0.809969,
+          "bbox": [
+            565.11,
+            34.14,
+            730.04,
+            577.78
+          ]
+        },
+        {
+          "detection_id": 48,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 251,
+          "category": "fire",
+          "confidence": 0.743835,
+          "bbox": [
+            538.81,
+            160.22,
+            719.48,
+            541.07
+          ]
+        },
+        {
+          "detection_id": 49,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 251,
+          "category": "fire",
+          "confidence": 0.255985,
+          "bbox": [
+            682.18,
+            477.41,
+            737.27,
+            591.97
+          ]
+        },
+        {
+          "detection_id": 50,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 256,
+          "category": "fire",
+          "confidence": 0.755668,
+          "bbox": [
+            548.48,
+            80.96,
+            728.55,
+            549.6
+          ]
+        },
+        {
+          "detection_id": 51,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 261,
+          "category": "fire",
+          "confidence": 0.786557,
+          "bbox": [
+            537.86,
+            260.73,
+            713.5,
+            559.39
+          ]
+        },
+        {
+          "detection_id": 52,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 266,
+          "category": "fire",
+          "confidence": 0.696679,
+          "bbox": [
+            532.5,
+            174.92,
+            729.39,
+            577.83
+          ]
+        },
+        {
+          "detection_id": 53,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 271,
+          "category": "fire",
+          "confidence": 0.856539,
+          "bbox": [
+            535.1,
+            97.8,
+            726.8,
+            564.59
+          ]
+        },
+        {
+          "detection_id": 54,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 271,
+          "category": "fire",
+          "confidence": 0.272125,
+          "bbox": [
+            678.55,
+            667.43,
+            706.91,
+            692.17
+          ]
+        },
+        {
+          "detection_id": 55,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 276,
+          "category": "fire",
+          "confidence": 0.795478,
+          "bbox": [
+            531.52,
+            89.8,
+            727.35,
+            569.16
+          ]
+        },
+        {
+          "detection_id": 56,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 281,
+          "category": "fire",
+          "confidence": 0.823879,
+          "bbox": [
+            535.82,
+            31.02,
+            726.77,
+            576.71
+          ]
+        },
+        {
+          "detection_id": 57,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 286,
+          "category": "fire",
+          "confidence": 0.760319,
+          "bbox": [
+            530.97,
+            193.94,
+            728.42,
+            560.55
+          ]
+        },
+        {
+          "detection_id": 58,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 286,
+          "category": "fire",
+          "confidence": 0.374815,
+          "bbox": [
+            669.93,
+            665.59,
+            707.57,
+            694.38
+          ]
+        },
+        {
+          "detection_id": 59,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 291,
+          "category": "fire",
+          "confidence": 0.775586,
+          "bbox": [
+            533.58,
+            197.18,
+            728.0,
+            558.92
+          ]
+        },
+        {
+          "detection_id": 60,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 296,
+          "category": "fire",
+          "confidence": 0.684189,
+          "bbox": [
+            555.73,
+            137.61,
+            726.63,
+            567.6
+          ]
+        },
+        {
+          "detection_id": 61,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 296,
+          "category": "fire",
+          "confidence": 0.587394,
+          "bbox": [
+            544.26,
+            423.35,
+            627.65,
+            559.5
+          ]
+        },
+        {
+          "detection_id": 63,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 301,
+          "category": "fire",
+          "confidence": 0.574987,
+          "bbox": [
+            556.55,
+            422.81,
+            618.05,
+            522.04
+          ]
+        },
+        {
+          "detection_id": 64,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 301,
+          "category": "fire",
+          "confidence": 0.480156,
+          "bbox": [
+            544.15,
+            220.51,
+            729.89,
+            559.02
+          ]
+        },
+        {
+          "detection_id": 65,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 306,
+          "category": "fire",
+          "confidence": 0.688996,
+          "bbox": [
+            559.62,
+            429.55,
+            626.43,
+            518.9
+          ]
+        },
+        {
+          "detection_id": 66,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 306,
+          "category": "fire",
+          "confidence": 0.659536,
+          "bbox": [
+            616.3,
+            129.74,
+            706.38,
+            478.78
+          ]
+        },
+        {
+          "detection_id": 67,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 311,
+          "category": "fire",
+          "confidence": 0.64649,
+          "bbox": [
+            558.2,
+            435.33,
+            628.94,
+            519.43
+          ]
+        },
+        {
+          "detection_id": 68,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 311,
+          "category": "fire",
+          "confidence": 0.534596,
+          "bbox": [
+            574.93,
+            124.02,
+            726.73,
+            547.2
+          ]
+        },
+        {
+          "detection_id": 69,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 311,
+          "category": "fire",
+          "confidence": 0.260385,
+          "bbox": [
+            609.0,
+            129.88,
+            698.05,
+            473.97
+          ]
+        },
+        {
+          "detection_id": 70,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 316,
+          "category": "fire",
+          "confidence": 0.657133,
+          "bbox": [
+            557.42,
+            130.95,
+            728.7,
+            561.78
+          ]
+        },
+        {
+          "detection_id": 71,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 316,
+          "category": "fire",
+          "confidence": 0.574973,
+          "bbox": [
+            554.81,
+            438.03,
+            633.13,
+            559.18
+          ]
+        },
+        {
+          "detection_id": 72,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 316,
+          "category": "fire",
+          "confidence": 0.560988,
+          "bbox": [
+            602.52,
+            6.95,
+            706.15,
+            109.12
+          ]
+        },
+        {
+          "detection_id": 73,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 316,
+          "category": "fire",
+          "confidence": 0.258154,
+          "bbox": [
+            616.13,
+            88.43,
+            702.53,
+            541.49
+          ]
+        },
+        {
+          "detection_id": 74,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 321,
+          "category": "fire",
+          "confidence": 0.763156,
+          "bbox": [
+            568.54,
+            11.22,
+            726.47,
+            536.44
+          ]
+        },
+        {
+          "detection_id": 75,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 326,
+          "category": "fire",
+          "confidence": 0.654712,
+          "bbox": [
+            569.74,
+            12.22,
+            727.15,
+            558.92
+          ]
+        },
+        {
+          "detection_id": 76,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 331,
+          "category": "fire",
+          "confidence": 0.676673,
+          "bbox": [
+            580.93,
+            138.6,
+            713.13,
+            519.27
+          ]
+        },
+        {
+          "detection_id": 77,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 336,
+          "category": "fire",
+          "confidence": 0.706739,
+          "bbox": [
+            602.73,
+            144.28,
+            713.56,
+            502.39
+          ]
+        },
+        {
+          "detection_id": 79,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 336,
+          "category": "fire",
+          "confidence": 0.273133,
+          "bbox": [
+            655.13,
+            669.01,
+            693.57,
+            693.38
+          ]
+        },
+        {
+          "detection_id": 80,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 341,
+          "category": "fire",
+          "confidence": 0.602852,
+          "bbox": [
+            613.37,
+            139.38,
+            706.42,
+            510.37
+          ]
+        },
+        {
+          "detection_id": 81,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 341,
+          "category": "fire",
+          "confidence": 0.273187,
+          "bbox": [
+            657.64,
+            668.54,
+            694.79,
+            693.86
+          ]
+        },
+        {
+          "detection_id": 82,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 346,
+          "category": "fire",
+          "confidence": 0.766806,
+          "bbox": [
+            585.82,
+            216.88,
+            728.21,
+            512.75
+          ]
+        },
+        {
+          "detection_id": 83,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 346,
+          "category": "fire",
+          "confidence": 0.314896,
+          "bbox": [
+            660.05,
+            668.45,
+            697.97,
+            695.99
+          ]
+        },
+        {
+          "detection_id": 84,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 351,
+          "category": "fire",
+          "confidence": 0.601438,
+          "bbox": [
+            629.66,
+            198.98,
+            715.18,
+            502.4
+          ]
+        },
+        {
+          "detection_id": 85,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 356,
+          "category": "fire",
+          "confidence": 0.710968,
+          "bbox": [
+            616.0,
+            205.75,
+            726.65,
+            514.48
+          ]
+        },
+        {
+          "detection_id": 86,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 361,
+          "category": "fire",
+          "confidence": 0.640076,
+          "bbox": [
+            633.23,
+            160.62,
+            763.85,
+            484.63
+          ]
+        },
+        {
+          "detection_id": 87,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 366,
+          "category": "fire",
+          "confidence": 0.640321,
+          "bbox": [
+            612.19,
+            115.31,
+            735.85,
+            483.66
+          ]
+        },
+        {
+          "detection_id": 88,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 371,
+          "category": "fire",
+          "confidence": 0.628583,
+          "bbox": [
+            638.89,
+            121.24,
+            745.76,
+            485.84
+          ]
+        },
+        {
+          "detection_id": 89,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 376,
+          "category": "fire",
+          "confidence": 0.751847,
+          "bbox": [
+            633.74,
+            218.81,
+            753.85,
+            484.48
+          ]
+        },
+        {
+          "detection_id": 90,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 381,
+          "category": "fire",
+          "confidence": 0.763188,
+          "bbox": [
+            610.91,
+            243.15,
+            719.95,
+            510.64
+          ]
+        },
+        {
+          "detection_id": 91,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 386,
+          "category": "fire",
+          "confidence": 0.716508,
+          "bbox": [
+            621.93,
+            216.3,
+            726.82,
+            516.34
+          ]
+        },
+        {
+          "detection_id": 93,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 391,
+          "category": "fire",
+          "confidence": 0.65723,
+          "bbox": [
+            607.64,
+            86.82,
+            701.03,
+            494.34
+          ]
+        },
+        {
+          "detection_id": 94,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 396,
+          "category": "fire",
+          "confidence": 0.728665,
+          "bbox": [
+            619.47,
+            181.14,
+            712.22,
+            513.92
+          ]
+        },
+        {
+          "detection_id": 95,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 401,
+          "category": "fire",
+          "confidence": 0.599947,
+          "bbox": [
+            634.31,
+            111.54,
+            705.86,
+            494.58
+          ]
+        },
+        {
+          "detection_id": 96,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 406,
+          "category": "fire",
+          "confidence": 0.654042,
+          "bbox": [
+            613.91,
+            162.32,
+            738.16,
+            509.99
+          ]
+        },
+        {
+          "detection_id": 97,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 411,
+          "category": "fire",
+          "confidence": 0.711696,
+          "bbox": [
+            596.62,
+            125.82,
+            728.04,
+            523.94
+          ]
+        },
+        {
+          "detection_id": 98,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 416,
+          "category": "fire",
+          "confidence": 0.684696,
+          "bbox": [
+            612.3,
+            192.98,
+            717.6,
+            509.04
+          ]
+        },
+        {
+          "detection_id": 99,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 421,
+          "category": "fire",
+          "confidence": 0.655585,
+          "bbox": [
+            586.69,
+            87.64,
+            725.74,
+            521.49
+          ]
+        },
+        {
+          "detection_id": 100,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 426,
+          "category": "fire",
+          "confidence": 0.714124,
+          "bbox": [
+            590.07,
+            127.44,
+            728.6,
+            525.11
+          ]
+        },
+        {
+          "detection_id": 101,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 431,
+          "category": "fire",
+          "confidence": 0.695542,
+          "bbox": [
+            616.97,
+            102.51,
+            706.99,
+            528.37
+          ]
+        },
+        {
+          "detection_id": 102,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 436,
+          "category": "fire",
+          "confidence": 0.749356,
+          "bbox": [
+            606.4,
+            129.25,
+            720.51,
+            535.26
+          ]
+        },
+        {
+          "detection_id": 103,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 441,
+          "category": "fire",
+          "confidence": 0.679205,
+          "bbox": [
+            619.32,
+            135.13,
+            726.23,
+            519.22
+          ]
+        },
+        {
+          "detection_id": 104,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 446,
+          "category": "fire",
+          "confidence": 0.694709,
+          "bbox": [
+            609.54,
+            93.03,
+            723.78,
+            537.99
+          ]
+        },
+        {
+          "detection_id": 106,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 451,
+          "category": "fire",
+          "confidence": 0.727817,
+          "bbox": [
+            622.97,
+            127.5,
+            723.84,
+            527.15
+          ]
+        },
+        {
+          "detection_id": 107,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 456,
+          "category": "fire",
+          "confidence": 0.717376,
+          "bbox": [
+            628.9,
+            137.03,
+            737.0,
+            530.54
+          ]
+        },
+        {
+          "detection_id": 108,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 456,
+          "category": "fire",
+          "confidence": 0.25226,
+          "bbox": [
+            682.51,
+            536.09,
+            736.71,
+            597.66
+          ]
+        },
+        {
+          "detection_id": 109,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 461,
+          "category": "fire",
+          "confidence": 0.674302,
+          "bbox": [
+            610.0,
+            156.76,
+            743.08,
+            531.12
+          ]
+        },
+        {
+          "detection_id": 111,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 461,
+          "category": "fire",
+          "confidence": 0.297561,
+          "bbox": [
+            682.16,
+            537.19,
+            739.29,
+            600.63
+          ]
+        },
+        {
+          "detection_id": 112,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 466,
+          "category": "fire",
+          "confidence": 0.615111,
+          "bbox": [
+            588.23,
+            96.33,
+            746.01,
+            555.17
+          ]
+        },
+        {
+          "detection_id": 113,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 466,
+          "category": "fire",
+          "confidence": 0.577371,
+          "bbox": [
+            622.95,
+            93.4,
+            703.62,
+            536.39
+          ]
+        },
+        {
+          "detection_id": 114,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 466,
+          "category": "fire",
+          "confidence": 0.259721,
+          "bbox": [
+            683.41,
+            537.82,
+            741.77,
+            599.27
+          ]
+        },
+        {
+          "detection_id": 115,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 471,
+          "category": "fire",
+          "confidence": 0.463542,
+          "bbox": [
+            621.05,
+            215.66,
+            683.06,
+            504.37
+          ]
+        },
+        {
+          "detection_id": 116,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 471,
+          "category": "fire",
+          "confidence": 0.451602,
+          "bbox": [
+            615.83,
+            208.92,
+            734.74,
+            525.86
+          ]
+        },
+        {
+          "detection_id": 117,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 476,
+          "category": "fire",
+          "confidence": 0.499981,
+          "bbox": [
+            612.35,
+            85.6,
+            690.03,
+            478.63
+          ]
+        },
+        {
+          "detection_id": 118,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 476,
+          "category": "fire",
+          "confidence": 0.458567,
+          "bbox": [
+            601.73,
+            77.18,
+            756.2,
+            614.0
+          ]
+        },
+        {
+          "detection_id": 119,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 481,
+          "category": "fire",
+          "confidence": 0.633634,
+          "bbox": [
+            587.67,
+            55.37,
+            750.12,
+            636.51
+          ]
+        },
+        {
+          "detection_id": 120,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 481,
+          "category": "fire",
+          "confidence": 0.356933,
+          "bbox": [
+            599.89,
+            59.74,
+            685.53,
+            467.45
+          ]
+        },
+        {
+          "detection_id": 121,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 486,
+          "category": "fire",
+          "confidence": 0.639045,
+          "bbox": [
+            619.53,
+            94.6,
+            719.5,
+            531.02
+          ]
+        },
+        {
+          "detection_id": 123,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 491,
+          "category": "fire",
+          "confidence": 0.510973,
+          "bbox": [
+            614.64,
+            193.87,
+            763.65,
+            530.77
+          ]
+        },
+        {
+          "detection_id": 124,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 491,
+          "category": "fire",
+          "confidence": 0.394565,
+          "bbox": [
+            610.69,
+            209.48,
+            692.06,
+            515.78
+          ]
+        },
+        {
+          "detection_id": 126,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 496,
+          "category": "fire",
+          "confidence": 0.646053,
+          "bbox": [
+            593.15,
+            62.03,
+            760.78,
+            619.51
+          ]
+        },
+        {
+          "detection_id": 127,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 496,
+          "category": "fire",
+          "confidence": 0.307949,
+          "bbox": [
+            614.21,
+            62.03,
+            691.28,
+            520.41
+          ]
+        },
+        {
+          "detection_id": 128,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 501,
+          "category": "fire",
+          "confidence": 0.641573,
+          "bbox": [
+            578.07,
+            127.93,
+            763.53,
+            642.34
+          ]
+        },
+        {
+          "detection_id": 129,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 501,
+          "category": "fire",
+          "confidence": 0.483277,
+          "bbox": [
+            586.96,
+            127.48,
+            698.4,
+            525.81
+          ]
+        },
+        {
+          "detection_id": 131,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 506,
+          "category": "fire",
+          "confidence": 0.555452,
+          "bbox": [
+            584.99,
+            182.03,
+            766.64,
+            618.85
+          ]
+        },
+        {
+          "detection_id": 132,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 506,
+          "category": "fire",
+          "confidence": 0.434969,
+          "bbox": [
+            598.34,
+            180.98,
+            702.48,
+            538.11
+          ]
+        },
+        {
+          "detection_id": 134,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 511,
+          "category": "fire",
+          "confidence": 0.511553,
+          "bbox": [
+            583.71,
+            166.89,
+            765.79,
+            615.39
+          ]
+        },
+        {
+          "detection_id": 135,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 511,
+          "category": "fire",
+          "confidence": 0.489753,
+          "bbox": [
+            599.83,
+            159.83,
+            691.61,
+            532.05
+          ]
+        },
+        {
+          "detection_id": 136,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 516,
+          "category": "fire",
+          "confidence": 0.575482,
+          "bbox": [
+            578.0,
+            172.63,
+            761.76,
+            587.84
+          ]
+        },
+        {
+          "detection_id": 137,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 516,
+          "category": "fire",
+          "confidence": 0.428922,
+          "bbox": [
+            589.07,
+            170.11,
+            676.54,
+            520.11
+          ]
+        },
+        {
+          "detection_id": 138,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 521,
+          "category": "fire",
+          "confidence": 0.543906,
+          "bbox": [
+            598.05,
+            162.27,
+            677.29,
+            523.55
+          ]
+        },
+        {
+          "detection_id": 139,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 521,
+          "category": "fire",
+          "confidence": 0.375056,
+          "bbox": [
+            582.04,
+            170.75,
+            767.96,
+            608.5
+          ]
+        },
+        {
+          "detection_id": 140,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 526,
+          "category": "fire",
+          "confidence": 0.672592,
+          "bbox": [
+            599.5,
+            222.79,
+            767.73,
+            570.04
+          ]
+        },
+        {
+          "detection_id": 141,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 526,
+          "category": "fire",
+          "confidence": 0.482637,
+          "bbox": [
+            594.46,
+            234.07,
+            694.42,
+            509.39
+          ]
+        },
+        {
+          "detection_id": 142,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 531,
+          "category": "fire",
+          "confidence": 0.553522,
+          "bbox": [
+            607.25,
+            162.35,
+            719.12,
+            537.72
+          ]
+        },
+        {
+          "detection_id": 143,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 536,
+          "category": "fire",
+          "confidence": 0.633768,
+          "bbox": [
+            594.76,
+            105.86,
+            771.9,
+            571.72
+          ]
+        },
+        {
+          "detection_id": 144,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 536,
+          "category": "fire",
+          "confidence": 0.511042,
+          "bbox": [
+            614.55,
+            94.63,
+            689.48,
+            520.44
+          ]
+        },
+        {
+          "detection_id": 145,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 541,
+          "category": "fire",
+          "confidence": 0.563449,
+          "bbox": [
+            608.45,
+            178.78,
+            697.76,
+            478.69
+          ]
+        },
+        {
+          "detection_id": 146,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 541,
+          "category": "fire",
+          "confidence": 0.435151,
+          "bbox": [
+            619.17,
+            159.99,
+            759.33,
+            562.62
+          ]
+        },
+        {
+          "detection_id": 147,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 541,
+          "category": "fire",
+          "confidence": 0.318968,
+          "bbox": [
+            702.45,
+            482.48,
+            777.5,
+            568.14
+          ]
+        },
+        {
+          "detection_id": 148,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 546,
+          "category": "fire",
+          "confidence": 0.332221,
+          "bbox": [
+            689.81,
+            474.67,
+            786.17,
+            573.45
+          ]
+        },
+        {
+          "detection_id": 149,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 551,
+          "category": "fire",
+          "confidence": 0.442207,
+          "bbox": [
+            605.13,
+            191.04,
+            678.87,
+            474.07
+          ]
+        },
+        {
+          "detection_id": 150,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 551,
+          "category": "fire",
+          "confidence": 0.409273,
+          "bbox": [
+            609.36,
+            183.34,
+            779.01,
+            571.0
+          ]
+        },
+        {
+          "detection_id": 151,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 556,
+          "category": "fire",
+          "confidence": 0.653683,
+          "bbox": [
+            703.82,
+            478.62,
+            782.91,
+            570.55
+          ]
+        },
+        {
+          "detection_id": 152,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 556,
+          "category": "fire",
+          "confidence": 0.495492,
+          "bbox": [
+            613.06,
+            210.62,
+            680.93,
+            491.11
+          ]
+        },
+        {
+          "detection_id": 153,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 561,
+          "category": "fire",
+          "confidence": 0.670652,
+          "bbox": [
+            707.21,
+            477.35,
+            785.86,
+            573.39
+          ]
+        },
+        {
+          "detection_id": 154,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 561,
+          "category": "fire",
+          "confidence": 0.665504,
+          "bbox": [
+            600.3,
+            182.37,
+            689.45,
+            489.67
+          ]
+        },
+        {
+          "detection_id": 155,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 566,
+          "category": "fire",
+          "confidence": 0.637928,
+          "bbox": [
+            707.05,
+            478.55,
+            783.72,
+            573.12
+          ]
+        },
+        {
+          "detection_id": 156,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 566,
+          "category": "fire",
+          "confidence": 0.566532,
+          "bbox": [
+            607.51,
+            124.24,
+            687.23,
+            496.3
+          ]
+        },
+        {
+          "detection_id": 157,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 571,
+          "category": "fire",
+          "confidence": 0.690817,
+          "bbox": [
+            620.39,
+            212.03,
+            698.35,
+            489.02
+          ]
+        },
+        {
+          "detection_id": 158,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 571,
+          "category": "fire",
+          "confidence": 0.581403,
+          "bbox": [
+            706.18,
+            472.61,
+            788.37,
+            583.7
+          ]
+        },
+        {
+          "detection_id": 159,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 576,
+          "category": "fire",
+          "confidence": 0.647738,
+          "bbox": [
+            618.3,
+            215.11,
+            689.1,
+            478.47
+          ]
+        },
+        {
+          "detection_id": 160,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 576,
+          "category": "fire",
+          "confidence": 0.615849,
+          "bbox": [
+            704.44,
+            465.57,
+            798.34,
+            633.37
+          ]
+        },
+        {
+          "detection_id": 161,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 581,
+          "category": "fire",
+          "confidence": 0.738151,
+          "bbox": [
+            612.9,
+            180.94,
+            695.26,
+            478.53
+          ]
+        },
+        {
+          "detection_id": 162,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 581,
+          "category": "fire",
+          "confidence": 0.58606,
+          "bbox": [
+            705.9,
+            464.93,
+            803.2,
+            628.06
+          ]
+        },
+        {
+          "detection_id": 163,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 586,
+          "category": "fire",
+          "confidence": 0.716304,
+          "bbox": [
+            703.37,
+            464.33,
+            813.65,
+            632.33
+          ]
+        },
+        {
+          "detection_id": 164,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 586,
+          "category": "fire",
+          "confidence": 0.702211,
+          "bbox": [
+            611.56,
+            203.26,
+            709.95,
+            485.75
+          ]
+        },
+        {
+          "detection_id": 166,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 591,
+          "category": "fire",
+          "confidence": 0.695655,
+          "bbox": [
+            703.14,
+            468.98,
+            813.23,
+            621.19
+          ]
+        },
+        {
+          "detection_id": 167,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 591,
+          "category": "fire",
+          "confidence": 0.566013,
+          "bbox": [
+            614.45,
+            205.95,
+            689.84,
+            475.27
+          ]
+        },
+        {
+          "detection_id": 169,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 596,
+          "category": "fire",
+          "confidence": 0.68796,
+          "bbox": [
+            704.48,
+            472.51,
+            808.73,
+            621.23
+          ]
+        },
+        {
+          "detection_id": 170,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 596,
+          "category": "fire",
+          "confidence": 0.629594,
+          "bbox": [
+            614.06,
+            188.79,
+            685.69,
+            479.15
+          ]
+        },
+        {
+          "detection_id": 171,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 601,
+          "category": "fire",
+          "confidence": 0.708234,
+          "bbox": [
+            614.38,
+            217.57,
+            690.45,
+            482.54
+          ]
+        },
+        {
+          "detection_id": 172,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 601,
+          "category": "fire",
+          "confidence": 0.668781,
+          "bbox": [
+            705.36,
+            476.23,
+            806.91,
+            629.59
+          ]
+        },
+        {
+          "detection_id": 173,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 606,
+          "category": "fire",
+          "confidence": 0.686734,
+          "bbox": [
+            706.45,
+            474.34,
+            807.76,
+            621.01
+          ]
+        },
+        {
+          "detection_id": 174,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 606,
+          "category": "fire",
+          "confidence": 0.672732,
+          "bbox": [
+            617.69,
+            179.93,
+            686.43,
+            477.63
+          ]
+        },
+        {
+          "detection_id": 175,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 611,
+          "category": "fire",
+          "confidence": 0.705426,
+          "bbox": [
+            713.29,
+            480.56,
+            799.59,
+            585.15
+          ]
+        },
+        {
+          "detection_id": 176,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 611,
+          "category": "fire",
+          "confidence": 0.668552,
+          "bbox": [
+            608.71,
+            197.61,
+            683.52,
+            480.29
+          ]
+        },
+        {
+          "detection_id": 177,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 616,
+          "category": "fire",
+          "confidence": 0.652295,
+          "bbox": [
+            616.75,
+            181.26,
+            691.5,
+            477.33
+          ]
+        },
+        {
+          "detection_id": 178,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 616,
+          "category": "fire",
+          "confidence": 0.537167,
+          "bbox": [
+            716.51,
+            488.17,
+            784.54,
+            583.5
+          ]
+        },
+        {
+          "detection_id": 179,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 621,
+          "category": "fire",
+          "confidence": 0.619177,
+          "bbox": [
+            608.47,
+            191.4,
+            680.61,
+            478.93
+          ]
+        },
+        {
+          "detection_id": 180,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 621,
+          "category": "fire",
+          "confidence": 0.434179,
+          "bbox": [
+            721.82,
+            492.24,
+            778.48,
+            567.71
+          ]
+        },
+        {
+          "detection_id": 181,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 626,
+          "category": "fire",
+          "confidence": 0.637027,
+          "bbox": [
+            602.57,
+            201.64,
+            680.05,
+            477.16
+          ]
+        },
+        {
+          "detection_id": 182,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 631,
+          "category": "fire",
+          "confidence": 0.642579,
+          "bbox": [
+            602.61,
+            227.82,
+            681.01,
+            478.07
+          ]
+        },
+        {
+          "detection_id": 183,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 636,
+          "category": "fire",
+          "confidence": 0.49728,
+          "bbox": [
+            596.89,
+            164.07,
+            670.61,
+            477.21
+          ]
+        },
+        {
+          "detection_id": 184,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 641,
+          "category": "fire",
+          "confidence": 0.674011,
+          "bbox": [
+            589.22,
+            215.93,
+            674.59,
+            475.97
+          ]
+        },
+        {
+          "detection_id": 185,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 646,
+          "category": "fire",
+          "confidence": 0.472684,
+          "bbox": [
+            606.48,
+            250.75,
+            681.2,
+            471.88
+          ]
+        },
+        {
+          "detection_id": 186,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 651,
+          "category": "fire",
+          "confidence": 0.266483,
+          "bbox": [
+            610.09,
+            213.45,
+            680.17,
+            467.92
+          ]
+        },
+        {
+          "detection_id": 187,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 656,
+          "category": "fire",
+          "confidence": 0.623848,
+          "bbox": [
+            596.74,
+            104.81,
+            683.54,
+            468.13
+          ]
+        },
+        {
+          "detection_id": 188,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 661,
+          "category": "fire",
+          "confidence": 0.738992,
+          "bbox": [
+            619.04,
+            242.87,
+            689.75,
+            473.32
+          ]
+        },
+        {
+          "detection_id": 189,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 666,
+          "category": "fire",
+          "confidence": 0.705444,
+          "bbox": [
+            618.0,
+            176.33,
+            686.8,
+            475.69
+          ]
+        },
+        {
+          "detection_id": 190,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 671,
+          "category": "fire",
+          "confidence": 0.595018,
+          "bbox": [
+            620.47,
+            194.64,
+            685.98,
+            476.05
+          ]
+        },
+        {
+          "detection_id": 191,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 676,
+          "category": "fire",
+          "confidence": 0.514351,
+          "bbox": [
+            625.12,
+            185.29,
+            695.08,
+            486.79
+          ]
+        },
+        {
+          "detection_id": 192,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 681,
+          "category": "fire",
+          "confidence": 0.357948,
+          "bbox": [
+            622.21,
+            256.21,
+            693.89,
+            483.52
+          ]
+        },
+        {
+          "detection_id": 193,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 686,
+          "category": "fire",
+          "confidence": 0.632948,
+          "bbox": [
+            621.24,
+            223.96,
+            693.0,
+            480.25
+          ]
+        },
+        {
+          "detection_id": 194,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 691,
+          "category": "fire",
+          "confidence": 0.576868,
+          "bbox": [
+            622.17,
+            242.61,
+            691.91,
+            481.01
+          ]
+        },
+        {
+          "detection_id": 195,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 696,
+          "category": "fire",
+          "confidence": 0.581951,
+          "bbox": [
+            622.35,
+            292.64,
+            691.16,
+            479.27
+          ]
+        },
+        {
+          "detection_id": 196,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 701,
+          "category": "fire",
+          "confidence": 0.589512,
+          "bbox": [
+            621.82,
+            304.47,
+            691.93,
+            481.83
+          ]
+        },
+        {
+          "detection_id": 197,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 706,
+          "category": "fire",
+          "confidence": 0.511483,
+          "bbox": [
+            617.98,
+            318.69,
+            692.25,
+            483.55
+          ]
+        },
+        {
+          "detection_id": 198,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 711,
+          "category": "fire",
+          "confidence": 0.679774,
+          "bbox": [
+            622.96,
+            289.84,
+            702.77,
+            480.73
+          ]
+        },
+        {
+          "detection_id": 199,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 716,
+          "category": "fire",
+          "confidence": 0.631278,
+          "bbox": [
+            622.91,
+            279.72,
+            693.99,
+            480.23
+          ]
+        },
+        {
+          "detection_id": 200,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 721,
+          "category": "fire",
+          "confidence": 0.652638,
+          "bbox": [
+            619.18,
+            321.86,
+            692.74,
+            483.3
+          ]
+        },
+        {
+          "detection_id": 201,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 726,
+          "category": "fire",
+          "confidence": 0.574683,
+          "bbox": [
+            620.15,
+            296.98,
+            691.7,
+            482.7
+          ]
+        },
+        {
+          "detection_id": 202,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 731,
+          "category": "fire",
+          "confidence": 0.634436,
+          "bbox": [
+            623.18,
+            301.76,
+            691.85,
+            481.93
+          ]
+        },
+        {
+          "detection_id": 203,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 741,
+          "category": "fire",
+          "confidence": 0.257255,
+          "bbox": [
+            624.45,
+            256.19,
+            693.56,
+            485.35
+          ]
+        },
+        {
+          "detection_id": 204,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 746,
+          "category": "fire",
+          "confidence": 0.339373,
+          "bbox": [
+            623.66,
+            261.25,
+            690.28,
+            485.4
+          ]
+        },
+        {
+          "detection_id": 205,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 751,
+          "category": "fire",
+          "confidence": 0.57358,
+          "bbox": [
+            620.57,
+            285.23,
+            688.17,
+            480.9
+          ]
+        },
+        {
+          "detection_id": 206,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 756,
+          "category": "fire",
+          "confidence": 0.549905,
+          "bbox": [
+            619.03,
+            288.69,
+            685.98,
+            484.0
+          ]
+        },
+        {
+          "detection_id": 207,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 761,
+          "category": "fire",
+          "confidence": 0.597357,
+          "bbox": [
+            618.46,
+            328.98,
+            686.36,
+            483.64
+          ]
+        },
+        {
+          "detection_id": 208,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 766,
+          "category": "fire",
+          "confidence": 0.46279,
+          "bbox": [
+            617.07,
+            329.33,
+            686.83,
+            486.92
+          ]
+        },
+        {
+          "detection_id": 209,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 771,
+          "category": "fire",
+          "confidence": 0.493319,
+          "bbox": [
+            621.64,
+            341.12,
+            690.68,
+            485.06
+          ]
+        },
+        {
+          "detection_id": 210,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 776,
+          "category": "fire",
+          "confidence": 0.753052,
+          "bbox": [
+            623.33,
+            313.15,
+            703.08,
+            472.7
+          ]
+        },
+        {
+          "detection_id": 211,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 781,
+          "category": "fire",
+          "confidence": 0.548305,
+          "bbox": [
+            620.32,
+            312.4,
+            685.7,
+            469.79
+          ]
+        },
+        {
+          "detection_id": 212,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 786,
+          "category": "fire",
+          "confidence": 0.414915,
+          "bbox": [
+            623.31,
+            275.02,
+            682.86,
+            465.87
+          ]
+        },
+        {
+          "detection_id": 213,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 791,
+          "category": "fire",
+          "confidence": 0.543224,
+          "bbox": [
+            625.76,
+            291.78,
+            683.41,
+            453.38
+          ]
+        },
+        {
+          "detection_id": 214,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 796,
+          "category": "fire",
+          "confidence": 0.444075,
+          "bbox": [
+            625.21,
+            295.9,
+            679.53,
+            453.71
+          ]
+        },
+        {
+          "detection_id": 215,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 801,
+          "category": "fire",
+          "confidence": 0.35867,
+          "bbox": [
+            617.21,
+            302.91,
+            683.41,
+            497.82
+          ]
+        },
+        {
+          "detection_id": 216,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 806,
+          "category": "fire",
+          "confidence": 0.372814,
+          "bbox": [
+            623.78,
+            328.66,
+            678.88,
+            459.89
+          ]
+        },
+        {
+          "detection_id": 217,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 806,
+          "category": "fire",
+          "confidence": 0.279968,
+          "bbox": [
+            602.13,
+            326.21,
+            687.87,
+            499.27
+          ]
+        },
+        {
+          "detection_id": 218,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 811,
+          "category": "fire",
+          "confidence": 0.382862,
+          "bbox": [
+            628.88,
+            309.08,
+            678.91,
+            458.08
+          ]
+        },
+        {
+          "detection_id": 219,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 811,
+          "category": "fire",
+          "confidence": 0.29965,
+          "bbox": [
+            602.81,
+            309.31,
+            688.37,
+            497.05
+          ]
+        },
+        {
+          "detection_id": 220,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 816,
+          "category": "fire",
+          "confidence": 0.674825,
+          "bbox": [
+            610.62,
+            311.63,
+            688.14,
+            502.54
+          ]
+        },
+        {
+          "detection_id": 221,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 821,
+          "category": "fire",
+          "confidence": 0.642406,
+          "bbox": [
+            606.06,
+            313.1,
+            687.62,
+            517.15
+          ]
+        },
+        {
+          "detection_id": 222,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 826,
+          "category": "fire",
+          "confidence": 0.51805,
+          "bbox": [
+            610.89,
+            327.06,
+            688.06,
+            508.62
+          ]
+        },
+        {
+          "detection_id": 223,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 831,
+          "category": "fire",
+          "confidence": 0.682106,
+          "bbox": [
+            605.76,
+            325.25,
+            691.64,
+            503.97
+          ]
+        },
+        {
+          "detection_id": 224,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 836,
+          "category": "fire",
+          "confidence": 0.436533,
+          "bbox": [
+            601.81,
+            356.56,
+            688.19,
+            512.74
+          ]
+        },
+        {
+          "detection_id": 225,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 841,
+          "category": "fire",
+          "confidence": 0.609412,
+          "bbox": [
+            612.36,
+            331.3,
+            682.89,
+            500.53
+          ]
+        },
+        {
+          "detection_id": 226,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 846,
+          "category": "fire",
+          "confidence": 0.574794,
+          "bbox": [
+            612.54,
+            318.69,
+            681.03,
+            497.51
+          ]
+        },
+        {
+          "detection_id": 227,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 851,
+          "category": "fire",
+          "confidence": 0.685125,
+          "bbox": [
+            615.9,
+            299.78,
+            685.92,
+            510.12
+          ]
+        },
+        {
+          "detection_id": 228,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 856,
+          "category": "fire",
+          "confidence": 0.682932,
+          "bbox": [
+            612.05,
+            311.56,
+            692.28,
+            508.91
+          ]
+        },
+        {
+          "detection_id": 229,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 861,
+          "category": "fire",
+          "confidence": 0.641241,
+          "bbox": [
+            613.92,
+            312.57,
+            690.14,
+            513.3
+          ]
+        },
+        {
+          "detection_id": 230,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 866,
+          "category": "fire",
+          "confidence": 0.627344,
+          "bbox": [
+            613.0,
+            330.67,
+            686.71,
+            513.13
+          ]
+        },
+        {
+          "detection_id": 231,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 871,
+          "category": "fire",
+          "confidence": 0.604505,
+          "bbox": [
+            613.72,
+            306.31,
+            686.59,
+            512.83
+          ]
+        },
+        {
+          "detection_id": 232,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 876,
+          "category": "fire",
+          "confidence": 0.552317,
+          "bbox": [
+            613.77,
+            308.21,
+            685.77,
+            509.25
+          ]
+        },
+        {
+          "detection_id": 233,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 881,
+          "category": "fire",
+          "confidence": 0.413096,
+          "bbox": [
+            614.01,
+            327.45,
+            680.92,
+            508.84
+          ]
+        },
+        {
+          "detection_id": 234,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 891,
+          "category": "fire",
+          "confidence": 0.255967,
+          "bbox": [
+            604.49,
+            322.83,
+            680.67,
+            513.06
+          ]
+        },
+        {
+          "detection_id": 235,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 896,
+          "category": "fire",
+          "confidence": 0.493282,
+          "bbox": [
+            612.25,
+            310.41,
+            678.79,
+            511.45
+          ]
+        },
+        {
+          "detection_id": 236,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 901,
+          "category": "fire",
+          "confidence": 0.496759,
+          "bbox": [
+            610.29,
+            317.63,
+            681.87,
+            509.76
+          ]
+        },
+        {
+          "detection_id": 237,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 921,
+          "category": "fire",
+          "confidence": 0.28341,
+          "bbox": [
+            608.64,
+            331.18,
+            682.85,
+            505.79
+          ]
+        },
+        {
+          "detection_id": 238,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 926,
+          "category": "fire",
+          "confidence": 0.259517,
+          "bbox": [
+            607.8,
+            335.59,
+            683.02,
+            505.8
+          ]
+        },
+        {
+          "detection_id": 239,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 951,
+          "category": "fire",
+          "confidence": 0.627385,
+          "bbox": [
+            618.2,
+            320.04,
+            684.24,
+            480.95
+          ]
+        },
+        {
+          "detection_id": 240,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 966,
+          "category": "fire",
+          "confidence": 0.269072,
+          "bbox": [
+            618.84,
+            305.54,
+            681.25,
+            481.09
+          ]
+        },
+        {
+          "detection_id": 241,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1021,
+          "category": "fire",
+          "confidence": 0.278528,
+          "bbox": [
+            617.09,
+            377.24,
+            685.85,
+            493.22
+          ]
+        },
+        {
+          "detection_id": 242,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1026,
+          "category": "fire",
+          "confidence": 0.268567,
+          "bbox": [
+            616.53,
+            384.13,
+            691.88,
+            497.62
+          ]
+        },
+        {
+          "detection_id": 243,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1031,
+          "category": "fire",
+          "confidence": 0.382088,
+          "bbox": [
+            614.06,
+            380.63,
+            693.87,
+            500.02
+          ]
+        },
+        {
+          "detection_id": 244,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1036,
+          "category": "fire",
+          "confidence": 0.588064,
+          "bbox": [
+            616.59,
+            382.34,
+            693.62,
+            499.74
+          ]
+        },
+        {
+          "detection_id": 245,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1041,
+          "category": "fire",
+          "confidence": 0.502457,
+          "bbox": [
+            616.86,
+            386.37,
+            692.97,
+            499.82
+          ]
+        },
+        {
+          "detection_id": 246,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1046,
+          "category": "fire",
+          "confidence": 0.359393,
+          "bbox": [
+            615.63,
+            382.1,
+            692.27,
+            500.72
+          ]
+        },
+        {
+          "detection_id": 247,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1051,
+          "category": "fire",
+          "confidence": 0.492176,
+          "bbox": [
+            620.78,
+            379.88,
+            685.86,
+            497.07
+          ]
+        },
+        {
+          "detection_id": 248,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1056,
+          "category": "fire",
+          "confidence": 0.566949,
+          "bbox": [
+            610.45,
+            398.43,
+            682.9,
+            490.76
+          ]
+        },
+        {
+          "detection_id": 249,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1066,
+          "category": "fire",
+          "confidence": 0.583675,
+          "bbox": [
+            607.95,
+            397.57,
+            686.44,
+            502.03
+          ]
+        },
+        {
+          "detection_id": 250,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1071,
+          "category": "fire",
+          "confidence": 0.438756,
+          "bbox": [
+            599.49,
+            397.85,
+            690.78,
+            507.36
+          ]
+        },
+        {
+          "detection_id": 251,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1076,
+          "category": "fire",
+          "confidence": 0.513439,
+          "bbox": [
+            598.61,
+            394.34,
+            689.9,
+            513.29
+          ]
+        },
+        {
+          "detection_id": 252,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1081,
+          "category": "fire",
+          "confidence": 0.698889,
+          "bbox": [
+            597.27,
+            394.23,
+            693.24,
+            518.55
+          ]
+        },
+        {
+          "detection_id": 253,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1086,
+          "category": "fire",
+          "confidence": 0.672401,
+          "bbox": [
+            599.39,
+            401.02,
+            691.49,
+            521.48
+          ]
+        },
+        {
+          "detection_id": 254,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1091,
+          "category": "fire",
+          "confidence": 0.602483,
+          "bbox": [
+            597.91,
+            399.05,
+            692.88,
+            523.43
+          ]
+        },
+        {
+          "detection_id": 255,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1096,
+          "category": "fire",
+          "confidence": 0.594111,
+          "bbox": [
+            595.4,
+            390.8,
+            691.35,
+            526.94
+          ]
+        },
+        {
+          "detection_id": 256,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1101,
+          "category": "fire",
+          "confidence": 0.535766,
+          "bbox": [
+            597.49,
+            396.24,
+            689.96,
+            526.03
+          ]
+        },
+        {
+          "detection_id": 257,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1106,
+          "category": "fire",
+          "confidence": 0.532815,
+          "bbox": [
+            599.99,
+            402.85,
+            688.68,
+            525.68
+          ]
+        },
+        {
+          "detection_id": 258,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1111,
+          "category": "fire",
+          "confidence": 0.557474,
+          "bbox": [
+            602.26,
+            410.72,
+            689.56,
+            523.74
+          ]
+        },
+        {
+          "detection_id": 259,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1116,
+          "category": "fire",
+          "confidence": 0.629526,
+          "bbox": [
+            599.75,
+            413.4,
+            688.03,
+            523.79
+          ]
+        },
+        {
+          "detection_id": 260,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1121,
+          "category": "fire",
+          "confidence": 0.663915,
+          "bbox": [
+            597.34,
+            415.44,
+            688.93,
+            522.84
+          ]
+        },
+        {
+          "detection_id": 261,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1126,
+          "category": "fire",
+          "confidence": 0.599329,
+          "bbox": [
+            597.01,
+            422.3,
+            686.51,
+            524.59
+          ]
+        },
+        {
+          "detection_id": 262,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1131,
+          "category": "fire",
+          "confidence": 0.623041,
+          "bbox": [
+            597.57,
+            424.6,
+            685.32,
+            525.23
+          ]
+        },
+        {
+          "detection_id": 263,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1136,
+          "category": "fire",
+          "confidence": 0.605575,
+          "bbox": [
+            599.36,
+            424.38,
+            684.76,
+            522.52
+          ]
+        },
+        {
+          "detection_id": 264,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1141,
+          "category": "fire",
+          "confidence": 0.609613,
+          "bbox": [
+            601.06,
+            430.73,
+            682.15,
+            519.79
+          ]
+        },
+        {
+          "detection_id": 265,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1146,
+          "category": "fire",
+          "confidence": 0.669274,
+          "bbox": [
+            599.81,
+            436.82,
+            678.26,
+            524.6
+          ]
+        },
+        {
+          "detection_id": 266,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1151,
+          "category": "fire",
+          "confidence": 0.686685,
+          "bbox": [
+            600.75,
+            439.22,
+            679.13,
+            520.45
+          ]
+        },
+        {
+          "detection_id": 267,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1156,
+          "category": "fire",
+          "confidence": 0.642831,
+          "bbox": [
+            601.31,
+            438.12,
+            678.26,
+            520.18
+          ]
+        },
+        {
+          "detection_id": 268,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1161,
+          "category": "fire",
+          "confidence": 0.545,
+          "bbox": [
+            609.2,
+            439.49,
+            677.25,
+            511.63
+          ]
+        },
+        {
+          "detection_id": 269,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1166,
+          "category": "fire",
+          "confidence": 0.551406,
+          "bbox": [
+            612.65,
+            443.31,
+            671.21,
+            512.41
+          ]
+        },
+        {
+          "detection_id": 270,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1171,
+          "category": "fire",
+          "confidence": 0.537168,
+          "bbox": [
+            615.14,
+            447.1,
+            669.77,
+            510.75
+          ]
+        },
+        {
+          "detection_id": 271,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1176,
+          "category": "fire",
+          "confidence": 0.459835,
+          "bbox": [
+            615.56,
+            448.67,
+            658.41,
+            496.39
+          ]
+        },
+        {
+          "detection_id": 272,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1176,
+          "category": "fire",
+          "confidence": 0.34456,
+          "bbox": [
+            612.02,
+            448.01,
+            678.09,
+            511.49
+          ]
+        },
+        {
+          "detection_id": 273,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1181,
+          "category": "fire",
+          "confidence": 0.406595,
+          "bbox": [
+            617.94,
+            454.22,
+            650.85,
+            490.03
+          ]
+        },
+        {
+          "detection_id": 274,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1181,
+          "category": "fire",
+          "confidence": 0.281368,
+          "bbox": [
+            614.24,
+            452.67,
+            678.03,
+            511.16
+          ]
+        },
+        {
+          "detection_id": 275,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1186,
+          "category": "fire",
+          "confidence": 0.405184,
+          "bbox": [
+            620.06,
+            461.45,
+            644.7,
+            489.3
+          ]
+        },
+        {
+          "detection_id": 276,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1191,
+          "category": "fire",
+          "confidence": 0.481156,
+          "bbox": [
+            621.08,
+            462.7,
+            649.45,
+            490.24
+          ]
+        },
+        {
+          "detection_id": 277,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1196,
+          "category": "fire",
+          "confidence": 0.510059,
+          "bbox": [
+            616.43,
+            443.12,
+            670.75,
+            498.0
+          ]
+        },
+        {
+          "detection_id": 278,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1201,
+          "category": "fire",
+          "confidence": 0.46866,
+          "bbox": [
+            616.08,
+            467.03,
+            647.81,
+            492.14
+          ]
+        },
+        {
+          "detection_id": 279,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1201,
+          "category": "fire",
+          "confidence": 0.336831,
+          "bbox": [
+            600.91,
+            465.69,
+            649.87,
+            531.47
+          ]
+        },
+        {
+          "detection_id": 280,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1206,
+          "category": "fire",
+          "confidence": 0.695515,
+          "bbox": [
+            599.32,
+            462.66,
+            671.87,
+            528.76
+          ]
+        },
+        {
+          "detection_id": 281,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1211,
+          "category": "fire",
+          "confidence": 0.490221,
+          "bbox": [
+            621.06,
+            478.56,
+            647.71,
+            493.21
+          ]
+        },
+        {
+          "detection_id": 282,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1216,
+          "category": "fire",
+          "confidence": 0.397425,
+          "bbox": [
+            611.7,
+            475.99,
+            632.94,
+            492.81
+          ]
+        },
+        {
+          "detection_id": 283,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1221,
+          "category": "fire",
+          "confidence": 0.38906,
+          "bbox": [
+            612.85,
+            461.07,
+            647.5,
+            492.58
+          ]
+        },
+        {
+          "detection_id": 284,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1221,
+          "category": "fire",
+          "confidence": 0.275903,
+          "bbox": [
+            604.72,
+            461.59,
+            650.15,
+            509.02
+          ]
+        },
+        {
+          "detection_id": 285,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1226,
+          "category": "fire",
+          "confidence": 0.322589,
+          "bbox": [
+            599.33,
+            480.37,
+            653.8,
+            528.77
+          ]
+        },
+        {
+          "detection_id": 286,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1231,
+          "category": "fire",
+          "confidence": 0.513456,
+          "bbox": [
+            598.34,
+            460.44,
+            657.84,
+            529.18
+          ]
+        },
+        {
+          "detection_id": 287,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1236,
+          "category": "fire",
+          "confidence": 0.605228,
+          "bbox": [
+            595.98,
+            472.11,
+            677.32,
+            529.81
+          ]
+        },
+        {
+          "detection_id": 288,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1241,
+          "category": "fire",
+          "confidence": 0.671673,
+          "bbox": [
+            594.82,
+            460.63,
+            684.31,
+            530.49
+          ]
+        },
+        {
+          "detection_id": 289,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1246,
+          "category": "fire",
+          "confidence": 0.390138,
+          "bbox": [
+            589.51,
+            445.64,
+            687.51,
+            535.87
+          ]
+        },
+        {
+          "detection_id": 290,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1251,
+          "category": "fire",
+          "confidence": 0.548844,
+          "bbox": [
+            600.87,
+            455.37,
+            683.6,
+            525.94
+          ]
+        },
+        {
+          "detection_id": 291,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1256,
+          "category": "fire",
+          "confidence": 0.343065,
+          "bbox": [
+            603.02,
+            469.97,
+            683.6,
+            533.02
+          ]
+        },
+        {
+          "detection_id": 292,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1261,
+          "category": "fire",
+          "confidence": 0.250179,
+          "bbox": [
+            615.8,
+            470.26,
+            684.54,
+            535.32
+          ]
+        },
+        {
+          "detection_id": 293,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1266,
+          "category": "fire",
+          "confidence": 0.350987,
+          "bbox": [
+            615.97,
+            468.32,
+            688.44,
+            534.83
+          ]
+        },
+        {
+          "detection_id": 294,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1271,
+          "category": "fire",
+          "confidence": 0.403326,
+          "bbox": [
+            620.13,
+            471.26,
+            648.86,
+            492.57
+          ]
+        },
+        {
+          "detection_id": 295,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1281,
+          "category": "fire",
+          "confidence": 0.397797,
+          "bbox": [
+            622.58,
+            477.05,
+            641.59,
+            491.76
+          ]
+        },
+        {
+          "detection_id": 296,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1286,
+          "category": "fire",
+          "confidence": 0.491351,
+          "bbox": [
+            623.45,
+            476.15,
+            644.43,
+            492.42
+          ]
+        },
+        {
+          "detection_id": 297,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1291,
+          "category": "fire",
+          "confidence": 0.45683,
+          "bbox": [
+            623.93,
+            478.79,
+            644.12,
+            491.8
+          ]
+        },
+        {
+          "detection_id": 298,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1296,
+          "category": "fire",
+          "confidence": 0.465384,
+          "bbox": [
+            624.14,
+            477.01,
+            644.08,
+            491.67
+          ]
+        },
+        {
+          "detection_id": 299,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1301,
+          "category": "fire",
+          "confidence": 0.273361,
+          "bbox": [
+            619.56,
+            478.77,
+            640.38,
+            493.01
+          ]
+        },
+        {
+          "detection_id": 300,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1306,
+          "category": "fire",
+          "confidence": 0.322214,
+          "bbox": [
+            616.17,
+            476.11,
+            680.34,
+            533.6
+          ]
+        },
+        {
+          "detection_id": 301,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1311,
+          "category": "fire",
+          "confidence": 0.281872,
+          "bbox": [
+            627.83,
+            486.23,
+            679.32,
+            533.52
+          ]
+        },
+        {
+          "detection_id": 302,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1321,
+          "category": "fire",
+          "confidence": 0.637096,
+          "bbox": [
+            609.99,
+            478.71,
+            678.35,
+            532.89
+          ]
+        },
+        {
+          "detection_id": 303,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1326,
+          "category": "fire",
+          "confidence": 0.558814,
+          "bbox": [
+            616.54,
+            484.53,
+            683.26,
+            548.45
+          ]
+        },
+        {
+          "detection_id": 304,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1331,
+          "category": "fire",
+          "confidence": 0.707522,
+          "bbox": [
+            615.61,
+            469.93,
+            676.71,
+            534.38
+          ]
+        },
+        {
+          "detection_id": 305,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1336,
+          "category": "fire",
+          "confidence": 0.54774,
+          "bbox": [
+            620.13,
+            476.78,
+            676.39,
+            534.93
+          ]
+        },
+        {
+          "detection_id": 306,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1341,
+          "category": "fire",
+          "confidence": 0.630709,
+          "bbox": [
+            620.56,
+            482.6,
+            678.42,
+            534.82
+          ]
+        },
+        {
+          "detection_id": 307,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1346,
+          "category": "fire",
+          "confidence": 0.511487,
+          "bbox": [
+            620.04,
+            488.35,
+            679.72,
+            537.53
+          ]
+        },
+        {
+          "detection_id": 308,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1351,
+          "category": "fire",
+          "confidence": 0.558415,
+          "bbox": [
+            625.81,
+            489.32,
+            677.99,
+            531.94
+          ]
+        },
+        {
+          "detection_id": 309,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1356,
+          "category": "fire",
+          "confidence": 0.318302,
+          "bbox": [
+            625.3,
+            487.61,
+            677.27,
+            528.85
+          ]
+        },
+        {
+          "detection_id": 310,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1376,
+          "category": "fire",
+          "confidence": 0.372714,
+          "bbox": [
+            615.82,
+            488.22,
+            678.57,
+            516.58
+          ]
+        },
+        {
+          "detection_id": 311,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1386,
+          "category": "fire",
+          "confidence": 0.31995,
+          "bbox": [
+            612.09,
+            493.35,
+            648.64,
+            534.76
+          ]
+        },
+        {
+          "detection_id": 312,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1386,
+          "category": "fire",
+          "confidence": 0.31985,
+          "bbox": [
+            656.62,
+            492.81,
+            676.92,
+            509.09
+          ]
+        },
+        {
+          "detection_id": 313,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1386,
+          "category": "fire",
+          "confidence": 0.27956,
+          "bbox": [
+            609.35,
+            490.94,
+            678.88,
+            535.37
+          ]
+        },
+        {
+          "detection_id": 314,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1391,
+          "category": "fire",
+          "confidence": 0.291423,
+          "bbox": [
+            603.83,
+            490.37,
+            681.54,
+            541.19
+          ]
+        },
+        {
+          "detection_id": 315,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1396,
+          "category": "fire",
+          "confidence": 0.25751,
+          "bbox": [
+            658.21,
+            493.08,
+            680.95,
+            519.16
+          ]
+        },
+        {
+          "detection_id": 316,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1401,
+          "category": "fire",
+          "confidence": 0.266695,
+          "bbox": [
+            658.96,
+            493.7,
+            675.66,
+            511.22
+          ]
+        },
+        {
+          "detection_id": 317,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1416,
+          "category": "fire",
+          "confidence": 0.251787,
+          "bbox": [
+            661.1,
+            493.38,
+            674.57,
+            507.04
+          ]
+        },
+        {
+          "detection_id": 318,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 1421,
+          "category": "fire",
+          "confidence": 0.333733,
+          "bbox": [
+            660.78,
+            493.23,
+            674.76,
+            507.17
+          ]
+        },
+        {
+          "detection_id": 13,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 116,
+          "category": "smoke",
+          "confidence": 0.327879,
+          "bbox": [
+            0.0,
+            14.88,
+            1270.65,
+            665.34
+          ]
+        },
+        {
+          "detection_id": 16,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 126,
+          "category": "smoke",
+          "confidence": 0.534795,
+          "bbox": [
+            0.0,
+            11.58,
+            1274.59,
+            662.58
+          ]
+        },
+        {
+          "detection_id": 21,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 146,
+          "category": "smoke",
+          "confidence": 0.335533,
+          "bbox": [
+            0.0,
+            13.85,
+            1261.61,
+            575.3
+          ]
+        },
+        {
+          "detection_id": 62,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 296,
+          "category": "smoke",
+          "confidence": 0.303991,
+          "bbox": [
+            1.16,
+            16.83,
+            1251.19,
+            669.46
+          ]
+        },
+        {
+          "detection_id": 78,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 336,
+          "category": "smoke",
+          "confidence": 0.405178,
+          "bbox": [
+            0.0,
+            13.4,
+            1279.96,
+            693.46
+          ]
+        },
+        {
+          "detection_id": 92,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 386,
+          "category": "smoke",
+          "confidence": 0.287766,
+          "bbox": [
+            219.84,
+            16.8,
+            1280.0,
+            688.42
+          ]
+        },
+        {
+          "detection_id": 105,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 446,
+          "category": "smoke",
+          "confidence": 0.332588,
+          "bbox": [
+            70.75,
+            10.65,
+            1275.51,
+            699.53
+          ]
+        },
+        {
+          "detection_id": 110,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 461,
+          "category": "smoke",
+          "confidence": 0.587738,
+          "bbox": [
+            22.61,
+            11.5,
+            1280.0,
+            695.02
+          ]
+        },
+        {
+          "detection_id": 122,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 486,
+          "category": "smoke",
+          "confidence": 0.270263,
+          "bbox": [
+            30.19,
+            13.38,
+            1185.19,
+            677.38
+          ]
+        },
+        {
+          "detection_id": 125,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 491,
+          "category": "smoke",
+          "confidence": 0.357685,
+          "bbox": [
+            34.05,
+            15.27,
+            1279.43,
+            693.41
+          ]
+        },
+        {
+          "detection_id": 130,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 501,
+          "category": "smoke",
+          "confidence": 0.337599,
+          "bbox": [
+            0.84,
+            13.25,
+            1203.09,
+            672.98
+          ]
+        },
+        {
+          "detection_id": 133,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 506,
+          "category": "smoke",
+          "confidence": 0.270035,
+          "bbox": [
+            79.92,
+            17.61,
+            1280.0,
+            696.35
+          ]
+        },
+        {
+          "detection_id": 165,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 586,
+          "category": "smoke",
+          "confidence": 0.546555,
+          "bbox": [
+            18.46,
+            15.19,
+            1279.02,
+            694.6
+          ]
+        },
+        {
+          "detection_id": 168,
+          "session_id": "offline-eval-1-610035a5-b3c8-50f8-a5d0-09b2737cb87b",
+          "frame_number": 591,
+          "category": "smoke",
+          "confidence": 0.258773,
+          "bbox": [
+            281.03,
+            16.61,
+            1280.0,
+            684.52
+          ]
+        }
+      ],
+      "verified_incidents": []
+    },
+    {
+      "video_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\negative\\16436842-hd_1920_1080_24fps.mp4",
+      "status": "complete",
+      "error": null,
+      "decoded_frames": 183,
+      "declared_frames": 183,
+      "sampled_frames": 37,
+      "inference_seconds": 1.875446,
+      "processing_seconds": 2.860888,
+      "manifest_label": {
+        "fire": false,
+        "smoke": false
+      },
+      "raw_detection_count": 7,
+      "raw_detection_counts": {
+        "fire": 0,
+        "smoke": 7
+      },
+      "raw_predictions": {
+        "fire": false,
+        "smoke": true
+      },
+      "verified_incident_count": 0,
+      "verified_incident_counts": {
+        "fire": 0,
+        "smoke": 0
+      },
+      "verified_predictions": {
+        "fire": false,
+        "smoke": false
+      },
+      "confidence_ranges": {
+        "fire": {
+          "min": null,
+          "max": null
+        },
+        "smoke": {
+          "min": 0.279672,
+          "max": 0.553671
+        }
+      },
+      "raw_detections": [
+        {
+          "detection_id": 319,
+          "session_id": "offline-eval-2-a8ee9b1e-feae-544c-b5af-194b6e2b9816",
+          "frame_number": 76,
+          "category": "smoke",
+          "confidence": 0.279672,
+          "bbox": [
+            417.84,
+            49.45,
+            736.25,
+            547.36
+          ]
+        },
+        {
+          "detection_id": 320,
+          "session_id": "offline-eval-2-a8ee9b1e-feae-544c-b5af-194b6e2b9816",
+          "frame_number": 81,
+          "category": "smoke",
+          "confidence": 0.449197,
+          "bbox": [
+            446.56,
+            29.26,
+            743.55,
+            556.5
+          ]
+        },
+        {
+          "detection_id": 321,
+          "session_id": "offline-eval-2-a8ee9b1e-feae-544c-b5af-194b6e2b9816",
+          "frame_number": 86,
+          "category": "smoke",
+          "confidence": 0.443035,
+          "bbox": [
+            529.97,
+            8.16,
+            738.06,
+            473.8
+          ]
+        },
+        {
+          "detection_id": 322,
+          "session_id": "offline-eval-2-a8ee9b1e-feae-544c-b5af-194b6e2b9816",
+          "frame_number": 91,
+          "category": "smoke",
+          "confidence": 0.405127,
+          "bbox": [
+            767.8,
+            310.8,
+            951.52,
+            481.81
+          ]
+        },
+        {
+          "detection_id": 323,
+          "session_id": "offline-eval-2-a8ee9b1e-feae-544c-b5af-194b6e2b9816",
+          "frame_number": 96,
+          "category": "smoke",
+          "confidence": 0.313581,
+          "bbox": [
+            935.36,
+            207.21,
+            1120.38,
+            411.86
+          ]
+        },
+        {
+          "detection_id": 324,
+          "session_id": "offline-eval-2-a8ee9b1e-feae-544c-b5af-194b6e2b9816",
+          "frame_number": 101,
+          "category": "smoke",
+          "confidence": 0.511696,
+          "bbox": [
+            1092.5,
+            113.68,
+            1279.0,
+            330.7
+          ]
+        },
+        {
+          "detection_id": 325,
+          "session_id": "offline-eval-2-a8ee9b1e-feae-544c-b5af-194b6e2b9816",
+          "frame_number": 121,
+          "category": "smoke",
+          "confidence": 0.553671,
+          "bbox": [
+            549.67,
+            169.49,
+            801.88,
+            554.39
+          ]
+        }
+      ],
+      "verified_incidents": []
+    },
+    {
+      "video_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\smoke\\3068-165796695_medium.mp4",
+      "status": "complete",
+      "error": null,
+      "decoded_frames": 250,
+      "declared_frames": 250,
+      "sampled_frames": 50,
+      "inference_seconds": 2.392363,
+      "processing_seconds": 3.808951,
+      "manifest_label": {
+        "fire": false,
+        "smoke": true
+      },
+      "raw_detection_count": 6,
+      "raw_detection_counts": {
+        "fire": 0,
+        "smoke": 6
+      },
+      "raw_predictions": {
+        "fire": false,
+        "smoke": true
+      },
+      "verified_incident_count": 0,
+      "verified_incident_counts": {
+        "fire": 0,
+        "smoke": 0
+      },
+      "verified_predictions": {
+        "fire": false,
+        "smoke": false
+      },
+      "confidence_ranges": {
+        "fire": {
+          "min": null,
+          "max": null
+        },
+        "smoke": {
+          "min": 0.258168,
+          "max": 0.59521
+        }
+      },
+      "raw_detections": [
+        {
+          "detection_id": 326,
+          "session_id": "offline-eval-3-4f817b78-e448-5b53-95cf-01d78fc0a3ea",
+          "frame_number": 161,
+          "category": "smoke",
+          "confidence": 0.258168,
+          "bbox": [
+            4.7,
+            11.95,
+            1280.0,
+            707.96
+          ]
+        },
+        {
+          "detection_id": 327,
+          "session_id": "offline-eval-3-4f817b78-e448-5b53-95cf-01d78fc0a3ea",
+          "frame_number": 171,
+          "category": "smoke",
+          "confidence": 0.570719,
+          "bbox": [
+            1.29,
+            17.09,
+            1277.56,
+            701.64
+          ]
+        },
+        {
+          "detection_id": 328,
+          "session_id": "offline-eval-3-4f817b78-e448-5b53-95cf-01d78fc0a3ea",
+          "frame_number": 176,
+          "category": "smoke",
+          "confidence": 0.59521,
+          "bbox": [
+            0.0,
+            15.72,
+            1270.9,
+            701.73
+          ]
+        },
+        {
+          "detection_id": 329,
+          "session_id": "offline-eval-3-4f817b78-e448-5b53-95cf-01d78fc0a3ea",
+          "frame_number": 191,
+          "category": "smoke",
+          "confidence": 0.362139,
+          "bbox": [
+            0.0,
+            14.22,
+            1223.91,
+            710.32
+          ]
+        },
+        {
+          "detection_id": 330,
+          "session_id": "offline-eval-3-4f817b78-e448-5b53-95cf-01d78fc0a3ea",
+          "frame_number": 201,
+          "category": "smoke",
+          "confidence": 0.364257,
+          "bbox": [
+            3.15,
+            10.86,
+            1157.59,
+            708.34
+          ]
+        },
+        {
+          "detection_id": 331,
+          "session_id": "offline-eval-3-4f817b78-e448-5b53-95cf-01d78fc0a3ea",
+          "frame_number": 206,
+          "category": "smoke",
+          "confidence": 0.272182,
+          "bbox": [
+            8.19,
+            10.77,
+            1130.91,
+            708.93
+          ]
+        }
+      ],
+      "verified_incidents": []
+    }
+  ],
+  "limitations": [
+    "Clip-level metrics use only clips decoded completely; incomplete and failed clips remain listed but are excluded.",
+    "Frame-window settings are not validated and do not establish real-world accuracy.",
+    "The manifest contains few independent clips; sampled frames are not independent evaluation samples."
+  ],
+  "evaluation_wall_seconds": 35.366882
+}

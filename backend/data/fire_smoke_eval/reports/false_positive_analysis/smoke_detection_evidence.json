@@ -1,0 +1,1115 @@
+{
+  "checkpoint": "D:\\AI Safety camera\\models\\fire_smoke.pt",
+  "confidence_threshold": 0.25,
+  "sampling_stride": 2,
+  "frame_number_convention": "one-based original decoded frame",
+  "detection_count": 63,
+  "clips": {
+    "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\fire\\3742-174173818_medium.mp4": {
+      "label": {
+        "fire": true,
+        "smoke": false
+      },
+      "raw_smoke_detections": 34,
+      "unique_smoke_frames": 34,
+      "contact_sheet": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\contact_sheet_smoke.jpg",
+      "frame_dir": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\annotated",
+      "crop_dir": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\crops"
+    },
+    "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\negative\\16436842-hd_1920_1080_24fps.mp4": {
+      "label": {
+        "fire": false,
+        "smoke": false
+      },
+      "raw_smoke_detections": 10,
+      "unique_smoke_frames": 10,
+      "contact_sheet": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\16436842-hd_1920_1080_24fps\\contact_sheet_smoke.jpg",
+      "frame_dir": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\16436842-hd_1920_1080_24fps\\smoke\\annotated",
+      "crop_dir": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\16436842-hd_1920_1080_24fps\\smoke\\crops"
+    },
+    "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\smoke\\3068-165796695_medium.mp4": {
+      "label": {
+        "fire": false,
+        "smoke": true
+      },
+      "raw_smoke_detections": 19,
+      "unique_smoke_frames": 19,
+      "contact_sheet": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3068-165796695_medium\\contact_sheet_smoke.jpg",
+      "frame_dir": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3068-165796695_medium\\smoke\\annotated",
+      "crop_dir": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3068-165796695_medium\\smoke\\crops"
+    }
+  },
+  "detections": [
+    {
+      "clip_filename": "3742-174173818_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\fire\\3742-174173818_medium.mp4",
+      "manifest_fire_present": true,
+      "manifest_smoke_present": false,
+      "category": "smoke",
+      "frame_number": 119,
+      "confidence": 0.254377,
+      "bbox": [
+        8.38,
+        19.01,
+        1247.91,
+        598.34
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\annotated\\frame_000119.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\crops\\frame_000119_det_01.jpg"
+    },
+    {
+      "clip_filename": "3742-174173818_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\fire\\3742-174173818_medium.mp4",
+      "manifest_fire_present": true,
+      "manifest_smoke_present": false,
+      "category": "smoke",
+      "frame_number": 129,
+      "confidence": 0.489212,
+      "bbox": [
+        4.83,
+        17.89,
+        1270.34,
+        577.91
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\annotated\\frame_000129.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\crops\\frame_000129_det_01.jpg"
+    },
+    {
+      "clip_filename": "3742-174173818_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\fire\\3742-174173818_medium.mp4",
+      "manifest_fire_present": true,
+      "manifest_smoke_present": false,
+      "category": "smoke",
+      "frame_number": 137,
+      "confidence": 0.250587,
+      "bbox": [
+        0.82,
+        14.37,
+        1263.08,
+        563.4
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\annotated\\frame_000137.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\crops\\frame_000137_det_01.jpg"
+    },
+    {
+      "clip_filename": "3742-174173818_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\fire\\3742-174173818_medium.mp4",
+      "manifest_fire_present": true,
+      "manifest_smoke_present": false,
+      "category": "smoke",
+      "frame_number": 143,
+      "confidence": 0.271346,
+      "bbox": [
+        11.44,
+        17.09,
+        1257.51,
+        572.04
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\annotated\\frame_000143.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\crops\\frame_000143_det_01.jpg"
+    },
+    {
+      "clip_filename": "3742-174173818_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\fire\\3742-174173818_medium.mp4",
+      "manifest_fire_present": true,
+      "manifest_smoke_present": false,
+      "category": "smoke",
+      "frame_number": 145,
+      "confidence": 0.274985,
+      "bbox": [
+        0.0,
+        12.89,
+        1269.46,
+        650.53
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\annotated\\frame_000145.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\crops\\frame_000145_det_01.jpg"
+    },
+    {
+      "clip_filename": "3742-174173818_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\fire\\3742-174173818_medium.mp4",
+      "manifest_fire_present": true,
+      "manifest_smoke_present": false,
+      "category": "smoke",
+      "frame_number": 285,
+      "confidence": 0.268959,
+      "bbox": [
+        95.1,
+        11.56,
+        1264.14,
+        682.95
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\annotated\\frame_000285.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\crops\\frame_000285_det_01.jpg"
+    },
+    {
+      "clip_filename": "3742-174173818_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\fire\\3742-174173818_medium.mp4",
+      "manifest_fire_present": true,
+      "manifest_smoke_present": false,
+      "category": "smoke",
+      "frame_number": 335,
+      "confidence": 0.345851,
+      "bbox": [
+        27.89,
+        13.12,
+        1275.0,
+        693.88
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\annotated\\frame_000335.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\crops\\frame_000335_det_01.jpg"
+    },
+    {
+      "clip_filename": "3742-174173818_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\fire\\3742-174173818_medium.mp4",
+      "manifest_fire_present": true,
+      "manifest_smoke_present": false,
+      "category": "smoke",
+      "frame_number": 337,
+      "confidence": 0.385036,
+      "bbox": [
+        24.54,
+        14.39,
+        1276.68,
+        692.71
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\annotated\\frame_000337.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\crops\\frame_000337_det_01.jpg"
+    },
+    {
+      "clip_filename": "3742-174173818_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\fire\\3742-174173818_medium.mp4",
+      "manifest_fire_present": true,
+      "manifest_smoke_present": false,
+      "category": "smoke",
+      "frame_number": 343,
+      "confidence": 0.334148,
+      "bbox": [
+        0.0,
+        9.64,
+        1271.88,
+        677.31
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\annotated\\frame_000343.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\crops\\frame_000343_det_01.jpg"
+    },
+    {
+      "clip_filename": "3742-174173818_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\fire\\3742-174173818_medium.mp4",
+      "manifest_fire_present": true,
+      "manifest_smoke_present": false,
+      "category": "smoke",
+      "frame_number": 345,
+      "confidence": 0.274122,
+      "bbox": [
+        56.47,
+        13.37,
+        1274.52,
+        700.28
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\annotated\\frame_000345.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\crops\\frame_000345_det_01.jpg"
+    },
+    {
+      "clip_filename": "3742-174173818_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\fire\\3742-174173818_medium.mp4",
+      "manifest_fire_present": true,
+      "manifest_smoke_present": false,
+      "category": "smoke",
+      "frame_number": 355,
+      "confidence": 0.284652,
+      "bbox": [
+        4.89,
+        11.97,
+        1167.86,
+        663.21
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\annotated\\frame_000355.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\crops\\frame_000355_det_01.jpg"
+    },
+    {
+      "clip_filename": "3742-174173818_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\fire\\3742-174173818_medium.mp4",
+      "manifest_fire_present": true,
+      "manifest_smoke_present": false,
+      "category": "smoke",
+      "frame_number": 357,
+      "confidence": 0.27386,
+      "bbox": [
+        9.81,
+        16.06,
+        1193.88,
+        584.29
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\annotated\\frame_000357.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\crops\\frame_000357_det_01.jpg"
+    },
+    {
+      "clip_filename": "3742-174173818_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\fire\\3742-174173818_medium.mp4",
+      "manifest_fire_present": true,
+      "manifest_smoke_present": false,
+      "category": "smoke",
+      "frame_number": 387,
+      "confidence": 0.267,
+      "bbox": [
+        34.33,
+        15.97,
+        1193.47,
+        568.67
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\annotated\\frame_000387.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\crops\\frame_000387_det_01.jpg"
+    },
+    {
+      "clip_filename": "3742-174173818_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\fire\\3742-174173818_medium.mp4",
+      "manifest_fire_present": true,
+      "manifest_smoke_present": false,
+      "category": "smoke",
+      "frame_number": 403,
+      "confidence": 0.325782,
+      "bbox": [
+        0.0,
+        8.81,
+        1265.21,
+        677.07
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\annotated\\frame_000403.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\crops\\frame_000403_det_01.jpg"
+    },
+    {
+      "clip_filename": "3742-174173818_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\fire\\3742-174173818_medium.mp4",
+      "manifest_fire_present": true,
+      "manifest_smoke_present": false,
+      "category": "smoke",
+      "frame_number": 461,
+      "confidence": 0.587738,
+      "bbox": [
+        22.61,
+        11.5,
+        1280.0,
+        695.02
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\annotated\\frame_000461.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\crops\\frame_000461_det_01.jpg"
+    },
+    {
+      "clip_filename": "3742-174173818_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\fire\\3742-174173818_medium.mp4",
+      "manifest_fire_present": true,
+      "manifest_smoke_present": false,
+      "category": "smoke",
+      "frame_number": 465,
+      "confidence": 0.35061,
+      "bbox": [
+        29.61,
+        14.08,
+        1279.03,
+        693.08
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\annotated\\frame_000465.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\crops\\frame_000465_det_01.jpg"
+    },
+    {
+      "clip_filename": "3742-174173818_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\fire\\3742-174173818_medium.mp4",
+      "manifest_fire_present": true,
+      "manifest_smoke_present": false,
+      "category": "smoke",
+      "frame_number": 473,
+      "confidence": 0.26627,
+      "bbox": [
+        41.18,
+        13.67,
+        1279.27,
+        690.2
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\annotated\\frame_000473.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\crops\\frame_000473_det_01.jpg"
+    },
+    {
+      "clip_filename": "3742-174173818_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\fire\\3742-174173818_medium.mp4",
+      "manifest_fire_present": true,
+      "manifest_smoke_present": false,
+      "category": "smoke",
+      "frame_number": 475,
+      "confidence": 0.297006,
+      "bbox": [
+        127.53,
+        14.02,
+        1280.0,
+        690.04
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\annotated\\frame_000475.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\crops\\frame_000475_det_01.jpg"
+    },
+    {
+      "clip_filename": "3742-174173818_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\fire\\3742-174173818_medium.mp4",
+      "manifest_fire_present": true,
+      "manifest_smoke_present": false,
+      "category": "smoke",
+      "frame_number": 477,
+      "confidence": 0.332741,
+      "bbox": [
+        25.9,
+        12.73,
+        1279.7,
+        694.31
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\annotated\\frame_000477.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\crops\\frame_000477_det_01.jpg"
+    },
+    {
+      "clip_filename": "3742-174173818_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\fire\\3742-174173818_medium.mp4",
+      "manifest_fire_present": true,
+      "manifest_smoke_present": false,
+      "category": "smoke",
+      "frame_number": 479,
+      "confidence": 0.334759,
+      "bbox": [
+        63.35,
+        13.9,
+        1278.46,
+        691.69
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\annotated\\frame_000479.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\crops\\frame_000479_det_01.jpg"
+    },
+    {
+      "clip_filename": "3742-174173818_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\fire\\3742-174173818_medium.mp4",
+      "manifest_fire_present": true,
+      "manifest_smoke_present": false,
+      "category": "smoke",
+      "frame_number": 483,
+      "confidence": 0.264292,
+      "bbox": [
+        52.83,
+        12.42,
+        1268.86,
+        701.29
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\annotated\\frame_000483.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\crops\\frame_000483_det_01.jpg"
+    },
+    {
+      "clip_filename": "3742-174173818_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\fire\\3742-174173818_medium.mp4",
+      "manifest_fire_present": true,
+      "manifest_smoke_present": false,
+      "category": "smoke",
+      "frame_number": 485,
+      "confidence": 0.2627,
+      "bbox": [
+        191.3,
+        12.57,
+        1280.0,
+        688.26
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\annotated\\frame_000485.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\crops\\frame_000485_det_01.jpg"
+    },
+    {
+      "clip_filename": "3742-174173818_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\fire\\3742-174173818_medium.mp4",
+      "manifest_fire_present": true,
+      "manifest_smoke_present": false,
+      "category": "smoke",
+      "frame_number": 491,
+      "confidence": 0.357685,
+      "bbox": [
+        34.05,
+        15.27,
+        1279.43,
+        693.41
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\annotated\\frame_000491.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\crops\\frame_000491_det_01.jpg"
+    },
+    {
+      "clip_filename": "3742-174173818_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\fire\\3742-174173818_medium.mp4",
+      "manifest_fire_present": true,
+      "manifest_smoke_present": false,
+      "category": "smoke",
+      "frame_number": 495,
+      "confidence": 0.375119,
+      "bbox": [
+        89.19,
+        14.11,
+        1279.33,
+        687.49
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\annotated\\frame_000495.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\crops\\frame_000495_det_01.jpg"
+    },
+    {
+      "clip_filename": "3742-174173818_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\fire\\3742-174173818_medium.mp4",
+      "manifest_fire_present": true,
+      "manifest_smoke_present": false,
+      "category": "smoke",
+      "frame_number": 499,
+      "confidence": 0.272926,
+      "bbox": [
+        111.55,
+        13.32,
+        1280.0,
+        687.15
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\annotated\\frame_000499.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\crops\\frame_000499_det_01.jpg"
+    },
+    {
+      "clip_filename": "3742-174173818_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\fire\\3742-174173818_medium.mp4",
+      "manifest_fire_present": true,
+      "manifest_smoke_present": false,
+      "category": "smoke",
+      "frame_number": 501,
+      "confidence": 0.337599,
+      "bbox": [
+        0.84,
+        13.25,
+        1203.09,
+        672.98
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\annotated\\frame_000501.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\crops\\frame_000501_det_01.jpg"
+    },
+    {
+      "clip_filename": "3742-174173818_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\fire\\3742-174173818_medium.mp4",
+      "manifest_fire_present": true,
+      "manifest_smoke_present": false,
+      "category": "smoke",
+      "frame_number": 503,
+      "confidence": 0.297985,
+      "bbox": [
+        38.72,
+        28.17,
+        959.46,
+        673.82
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\annotated\\frame_000503.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\crops\\frame_000503_det_01.jpg"
+    },
+    {
+      "clip_filename": "3742-174173818_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\fire\\3742-174173818_medium.mp4",
+      "manifest_fire_present": true,
+      "manifest_smoke_present": false,
+      "category": "smoke",
+      "frame_number": 513,
+      "confidence": 0.291446,
+      "bbox": [
+        135.27,
+        17.39,
+        1280.0,
+        685.92
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\annotated\\frame_000513.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\crops\\frame_000513_det_01.jpg"
+    },
+    {
+      "clip_filename": "3742-174173818_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\fire\\3742-174173818_medium.mp4",
+      "manifest_fire_present": true,
+      "manifest_smoke_present": false,
+      "category": "smoke",
+      "frame_number": 559,
+      "confidence": 0.379463,
+      "bbox": [
+        32.97,
+        13.81,
+        1280.0,
+        701.72
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\annotated\\frame_000559.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\crops\\frame_000559_det_01.jpg"
+    },
+    {
+      "clip_filename": "3742-174173818_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\fire\\3742-174173818_medium.mp4",
+      "manifest_fire_present": true,
+      "manifest_smoke_present": false,
+      "category": "smoke",
+      "frame_number": 577,
+      "confidence": 0.318074,
+      "bbox": [
+        1.59,
+        12.63,
+        1275.85,
+        681.73
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\annotated\\frame_000577.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\crops\\frame_000577_det_01.jpg"
+    },
+    {
+      "clip_filename": "3742-174173818_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\fire\\3742-174173818_medium.mp4",
+      "manifest_fire_present": true,
+      "manifest_smoke_present": false,
+      "category": "smoke",
+      "frame_number": 583,
+      "confidence": 0.285098,
+      "bbox": [
+        116.55,
+        14.87,
+        1277.63,
+        694.36
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\annotated\\frame_000583.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\crops\\frame_000583_det_01.jpg"
+    },
+    {
+      "clip_filename": "3742-174173818_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\fire\\3742-174173818_medium.mp4",
+      "manifest_fire_present": true,
+      "manifest_smoke_present": false,
+      "category": "smoke",
+      "frame_number": 587,
+      "confidence": 0.404268,
+      "bbox": [
+        66.04,
+        14.04,
+        1278.37,
+        681.66
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\annotated\\frame_000587.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\crops\\frame_000587_det_01.jpg"
+    },
+    {
+      "clip_filename": "3742-174173818_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\fire\\3742-174173818_medium.mp4",
+      "manifest_fire_present": true,
+      "manifest_smoke_present": false,
+      "category": "smoke",
+      "frame_number": 591,
+      "confidence": 0.258773,
+      "bbox": [
+        281.03,
+        16.61,
+        1280.0,
+        684.52
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\annotated\\frame_000591.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\crops\\frame_000591_det_01.jpg"
+    },
+    {
+      "clip_filename": "3742-174173818_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\fire\\3742-174173818_medium.mp4",
+      "manifest_fire_present": true,
+      "manifest_smoke_present": false,
+      "category": "smoke",
+      "frame_number": 593,
+      "confidence": 0.394357,
+      "bbox": [
+        53.33,
+        11.36,
+        1280.0,
+        700.16
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\annotated\\frame_000593.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3742-174173818_medium\\smoke\\crops\\frame_000593_det_01.jpg"
+    },
+    {
+      "clip_filename": "16436842-hd_1920_1080_24fps.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\negative\\16436842-hd_1920_1080_24fps.mp4",
+      "manifest_fire_present": false,
+      "manifest_smoke_present": false,
+      "category": "smoke",
+      "frame_number": 81,
+      "confidence": 0.449197,
+      "bbox": [
+        446.56,
+        29.26,
+        743.55,
+        556.5
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\16436842-hd_1920_1080_24fps\\smoke\\annotated\\frame_000081.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\16436842-hd_1920_1080_24fps\\smoke\\crops\\frame_000081_det_01.jpg"
+    },
+    {
+      "clip_filename": "16436842-hd_1920_1080_24fps.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\negative\\16436842-hd_1920_1080_24fps.mp4",
+      "manifest_fire_present": false,
+      "manifest_smoke_present": false,
+      "category": "smoke",
+      "frame_number": 83,
+      "confidence": 0.890235,
+      "bbox": [
+        469.05,
+        12.59,
+        739.95,
+        572.02
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\16436842-hd_1920_1080_24fps\\smoke\\annotated\\frame_000083.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\16436842-hd_1920_1080_24fps\\smoke\\crops\\frame_000083_det_01.jpg"
+    },
+    {
+      "clip_filename": "16436842-hd_1920_1080_24fps.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\negative\\16436842-hd_1920_1080_24fps.mp4",
+      "manifest_fire_present": false,
+      "manifest_smoke_present": false,
+      "category": "smoke",
+      "frame_number": 85,
+      "confidence": 0.69618,
+      "bbox": [
+        515.02,
+        8.33,
+        737.66,
+        560.74
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\16436842-hd_1920_1080_24fps\\smoke\\annotated\\frame_000085.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\16436842-hd_1920_1080_24fps\\smoke\\crops\\frame_000085_det_01.jpg"
+    },
+    {
+      "clip_filename": "16436842-hd_1920_1080_24fps.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\negative\\16436842-hd_1920_1080_24fps.mp4",
+      "manifest_fire_present": false,
+      "manifest_smoke_present": false,
+      "category": "smoke",
+      "frame_number": 91,
+      "confidence": 0.405127,
+      "bbox": [
+        767.8,
+        310.8,
+        951.52,
+        481.81
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\16436842-hd_1920_1080_24fps\\smoke\\annotated\\frame_000091.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\16436842-hd_1920_1080_24fps\\smoke\\crops\\frame_000091_det_01.jpg"
+    },
+    {
+      "clip_filename": "16436842-hd_1920_1080_24fps.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\negative\\16436842-hd_1920_1080_24fps.mp4",
+      "manifest_fire_present": false,
+      "manifest_smoke_present": false,
+      "category": "smoke",
+      "frame_number": 93,
+      "confidence": 0.390537,
+      "bbox": [
+        836.44,
+        270.14,
+        1020.75,
+        434.04
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\16436842-hd_1920_1080_24fps\\smoke\\annotated\\frame_000093.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\16436842-hd_1920_1080_24fps\\smoke\\crops\\frame_000093_det_01.jpg"
+    },
+    {
+      "clip_filename": "16436842-hd_1920_1080_24fps.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\negative\\16436842-hd_1920_1080_24fps.mp4",
+      "manifest_fire_present": false,
+      "manifest_smoke_present": false,
+      "category": "smoke",
+      "frame_number": 97,
+      "confidence": 0.750665,
+      "bbox": [
+        966.04,
+        200.9,
+        1153.78,
+        400.12
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\16436842-hd_1920_1080_24fps\\smoke\\annotated\\frame_000097.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\16436842-hd_1920_1080_24fps\\smoke\\crops\\frame_000097_det_01.jpg"
+    },
+    {
+      "clip_filename": "16436842-hd_1920_1080_24fps.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\negative\\16436842-hd_1920_1080_24fps.mp4",
+      "manifest_fire_present": false,
+      "manifest_smoke_present": false,
+      "category": "smoke",
+      "frame_number": 99,
+      "confidence": 0.70556,
+      "bbox": [
+        1026.58,
+        167.56,
+        1225.11,
+        364.98
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\16436842-hd_1920_1080_24fps\\smoke\\annotated\\frame_000099.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\16436842-hd_1920_1080_24fps\\smoke\\crops\\frame_000099_det_01.jpg"
+    },
+    {
+      "clip_filename": "16436842-hd_1920_1080_24fps.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\negative\\16436842-hd_1920_1080_24fps.mp4",
+      "manifest_fire_present": false,
+      "manifest_smoke_present": false,
+      "category": "smoke",
+      "frame_number": 101,
+      "confidence": 0.511696,
+      "bbox": [
+        1092.5,
+        113.68,
+        1279.0,
+        330.7
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\16436842-hd_1920_1080_24fps\\smoke\\annotated\\frame_000101.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\16436842-hd_1920_1080_24fps\\smoke\\crops\\frame_000101_det_01.jpg"
+    },
+    {
+      "clip_filename": "16436842-hd_1920_1080_24fps.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\negative\\16436842-hd_1920_1080_24fps.mp4",
+      "manifest_fire_present": false,
+      "manifest_smoke_present": false,
+      "category": "smoke",
+      "frame_number": 117,
+      "confidence": 0.294454,
+      "bbox": [
+        585.66,
+        131.97,
+        842.85,
+        496.64
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\16436842-hd_1920_1080_24fps\\smoke\\annotated\\frame_000117.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\16436842-hd_1920_1080_24fps\\smoke\\crops\\frame_000117_det_01.jpg"
+    },
+    {
+      "clip_filename": "16436842-hd_1920_1080_24fps.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\negative\\16436842-hd_1920_1080_24fps.mp4",
+      "manifest_fire_present": false,
+      "manifest_smoke_present": false,
+      "category": "smoke",
+      "frame_number": 121,
+      "confidence": 0.553671,
+      "bbox": [
+        549.67,
+        169.49,
+        801.88,
+        554.39
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\16436842-hd_1920_1080_24fps\\smoke\\annotated\\frame_000121.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\16436842-hd_1920_1080_24fps\\smoke\\crops\\frame_000121_det_01.jpg"
+    },
+    {
+      "clip_filename": "3068-165796695_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\smoke\\3068-165796695_medium.mp4",
+      "manifest_fire_present": false,
+      "manifest_smoke_present": true,
+      "category": "smoke",
+      "frame_number": 127,
+      "confidence": 0.321231,
+      "bbox": [
+        0.44,
+        116.71,
+        1272.8,
+        706.01
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3068-165796695_medium\\smoke\\annotated\\frame_000127.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3068-165796695_medium\\smoke\\crops\\frame_000127_det_01.jpg"
+    },
+    {
+      "clip_filename": "3068-165796695_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\smoke\\3068-165796695_medium.mp4",
+      "manifest_fire_present": false,
+      "manifest_smoke_present": true,
+      "category": "smoke",
+      "frame_number": 153,
+      "confidence": 0.365516,
+      "bbox": [
+        2.93,
+        22.44,
+        1279.89,
+        711.15
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3068-165796695_medium\\smoke\\annotated\\frame_000153.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3068-165796695_medium\\smoke\\crops\\frame_000153_det_01.jpg"
+    },
+    {
+      "clip_filename": "3068-165796695_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\smoke\\3068-165796695_medium.mp4",
+      "manifest_fire_present": false,
+      "manifest_smoke_present": true,
+      "category": "smoke",
+      "frame_number": 161,
+      "confidence": 0.258168,
+      "bbox": [
+        4.7,
+        11.95,
+        1280.0,
+        707.96
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3068-165796695_medium\\smoke\\annotated\\frame_000161.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3068-165796695_medium\\smoke\\crops\\frame_000161_det_01.jpg"
+    },
+    {
+      "clip_filename": "3068-165796695_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\smoke\\3068-165796695_medium.mp4",
+      "manifest_fire_present": false,
+      "manifest_smoke_present": true,
+      "category": "smoke",
+      "frame_number": 165,
+      "confidence": 0.302095,
+      "bbox": [
+        1.76,
+        13.82,
+        1278.69,
+        710.73
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3068-165796695_medium\\smoke\\annotated\\frame_000165.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3068-165796695_medium\\smoke\\crops\\frame_000165_det_01.jpg"
+    },
+    {
+      "clip_filename": "3068-165796695_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\smoke\\3068-165796695_medium.mp4",
+      "manifest_fire_present": false,
+      "manifest_smoke_present": true,
+      "category": "smoke",
+      "frame_number": 167,
+      "confidence": 0.464874,
+      "bbox": [
+        0.0,
+        15.76,
+        1278.37,
+        709.62
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3068-165796695_medium\\smoke\\annotated\\frame_000167.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3068-165796695_medium\\smoke\\crops\\frame_000167_det_01.jpg"
+    },
+    {
+      "clip_filename": "3068-165796695_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\smoke\\3068-165796695_medium.mp4",
+      "manifest_fire_present": false,
+      "manifest_smoke_present": true,
+      "category": "smoke",
+      "frame_number": 169,
+      "confidence": 0.741274,
+      "bbox": [
+        0.58,
+        19.25,
+        1277.02,
+        701.5
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3068-165796695_medium\\smoke\\annotated\\frame_000169.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3068-165796695_medium\\smoke\\crops\\frame_000169_det_01.jpg"
+    },
+    {
+      "clip_filename": "3068-165796695_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\smoke\\3068-165796695_medium.mp4",
+      "manifest_fire_present": false,
+      "manifest_smoke_present": true,
+      "category": "smoke",
+      "frame_number": 171,
+      "confidence": 0.570719,
+      "bbox": [
+        1.29,
+        17.09,
+        1277.56,
+        701.64
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3068-165796695_medium\\smoke\\annotated\\frame_000171.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3068-165796695_medium\\smoke\\crops\\frame_000171_det_01.jpg"
+    },
+    {
+      "clip_filename": "3068-165796695_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\smoke\\3068-165796695_medium.mp4",
+      "manifest_fire_present": false,
+      "manifest_smoke_present": true,
+      "category": "smoke",
+      "frame_number": 173,
+      "confidence": 0.493746,
+      "bbox": [
+        0.0,
+        17.19,
+        1264.95,
+        703.86
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3068-165796695_medium\\smoke\\annotated\\frame_000173.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3068-165796695_medium\\smoke\\crops\\frame_000173_det_01.jpg"
+    },
+    {
+      "clip_filename": "3068-165796695_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\smoke\\3068-165796695_medium.mp4",
+      "manifest_fire_present": false,
+      "manifest_smoke_present": true,
+      "category": "smoke",
+      "frame_number": 175,
+      "confidence": 0.578719,
+      "bbox": [
+        0.0,
+        15.12,
+        1270.1,
+        704.01
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3068-165796695_medium\\smoke\\annotated\\frame_000175.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3068-165796695_medium\\smoke\\crops\\frame_000175_det_01.jpg"
+    },
+    {
+      "clip_filename": "3068-165796695_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\smoke\\3068-165796695_medium.mp4",
+      "manifest_fire_present": false,
+      "manifest_smoke_present": true,
+      "category": "smoke",
+      "frame_number": 177,
+      "confidence": 0.541739,
+      "bbox": [
+        0.0,
+        16.38,
+        1270.17,
+        697.79
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3068-165796695_medium\\smoke\\annotated\\frame_000177.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3068-165796695_medium\\smoke\\crops\\frame_000177_det_01.jpg"
+    },
+    {
+      "clip_filename": "3068-165796695_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\smoke\\3068-165796695_medium.mp4",
+      "manifest_fire_present": false,
+      "manifest_smoke_present": true,
+      "category": "smoke",
+      "frame_number": 179,
+      "confidence": 0.646688,
+      "bbox": [
+        0.82,
+        17.59,
+        1272.48,
+        696.0
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3068-165796695_medium\\smoke\\annotated\\frame_000179.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3068-165796695_medium\\smoke\\crops\\frame_000179_det_01.jpg"
+    },
+    {
+      "clip_filename": "3068-165796695_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\smoke\\3068-165796695_medium.mp4",
+      "manifest_fire_present": false,
+      "manifest_smoke_present": true,
+      "category": "smoke",
+      "frame_number": 189,
+      "confidence": 0.286803,
+      "bbox": [
+        0.0,
+        14.46,
+        1159.41,
+        700.5
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3068-165796695_medium\\smoke\\annotated\\frame_000189.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3068-165796695_medium\\smoke\\crops\\frame_000189_det_01.jpg"
+    },
+    {
+      "clip_filename": "3068-165796695_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\smoke\\3068-165796695_medium.mp4",
+      "manifest_fire_present": false,
+      "manifest_smoke_present": true,
+      "category": "smoke",
+      "frame_number": 191,
+      "confidence": 0.362139,
+      "bbox": [
+        0.0,
+        14.22,
+        1223.91,
+        710.32
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3068-165796695_medium\\smoke\\annotated\\frame_000191.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3068-165796695_medium\\smoke\\crops\\frame_000191_det_01.jpg"
+    },
+    {
+      "clip_filename": "3068-165796695_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\smoke\\3068-165796695_medium.mp4",
+      "manifest_fire_present": false,
+      "manifest_smoke_present": true,
+      "category": "smoke",
+      "frame_number": 199,
+      "confidence": 0.273054,
+      "bbox": [
+        2.2,
+        12.83,
+        1158.44,
+        707.77
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3068-165796695_medium\\smoke\\annotated\\frame_000199.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3068-165796695_medium\\smoke\\crops\\frame_000199_det_01.jpg"
+    },
+    {
+      "clip_filename": "3068-165796695_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\smoke\\3068-165796695_medium.mp4",
+      "manifest_fire_present": false,
+      "manifest_smoke_present": true,
+      "category": "smoke",
+      "frame_number": 201,
+      "confidence": 0.364257,
+      "bbox": [
+        3.15,
+        10.86,
+        1157.59,
+        708.34
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3068-165796695_medium\\smoke\\annotated\\frame_000201.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3068-165796695_medium\\smoke\\crops\\frame_000201_det_01.jpg"
+    },
+    {
+      "clip_filename": "3068-165796695_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\smoke\\3068-165796695_medium.mp4",
+      "manifest_fire_present": false,
+      "manifest_smoke_present": true,
+      "category": "smoke",
+      "frame_number": 203,
+      "confidence": 0.255011,
+      "bbox": [
+        7.59,
+        11.7,
+        1161.64,
+        708.67
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3068-165796695_medium\\smoke\\annotated\\frame_000203.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3068-165796695_medium\\smoke\\crops\\frame_000203_det_01.jpg"
+    },
+    {
+      "clip_filename": "3068-165796695_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\smoke\\3068-165796695_medium.mp4",
+      "manifest_fire_present": false,
+      "manifest_smoke_present": true,
+      "category": "smoke",
+      "frame_number": 207,
+      "confidence": 0.333638,
+      "bbox": [
+        11.46,
+        10.03,
+        1117.63,
+        708.28
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3068-165796695_medium\\smoke\\annotated\\frame_000207.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3068-165796695_medium\\smoke\\crops\\frame_000207_det_01.jpg"
+    },
+    {
+      "clip_filename": "3068-165796695_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\smoke\\3068-165796695_medium.mp4",
+      "manifest_fire_present": false,
+      "manifest_smoke_present": true,
+      "category": "smoke",
+      "frame_number": 209,
+      "confidence": 0.423688,
+      "bbox": [
+        19.85,
+        7.57,
+        1106.55,
+        709.32
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3068-165796695_medium\\smoke\\annotated\\frame_000209.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3068-165796695_medium\\smoke\\crops\\frame_000209_det_01.jpg"
+    },
+    {
+      "clip_filename": "3068-165796695_medium.mp4",
+      "clip_path": "D:\\AI Safety camera\\backend\\data\\fire_smoke_eval\\smoke\\3068-165796695_medium.mp4",
+      "manifest_fire_present": false,
+      "manifest_smoke_present": true,
+      "category": "smoke",
+      "frame_number": 213,
+      "confidence": 0.277289,
+      "bbox": [
+        15.62,
+        6.97,
+        1080.0,
+        713.29
+      ],
+      "annotated_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3068-165796695_medium\\smoke\\annotated\\frame_000213.jpg",
+      "crop_image_path": "data\\fire_smoke_eval\\reports\\false_positive_analysis\\visual_evidence\\3068-165796695_medium\\smoke\\crops\\frame_000213_det_01.jpg"
+    }
+  ]
+}
